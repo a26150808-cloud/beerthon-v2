@@ -47,5 +47,7 @@ def main():
     git('commit','--only','-m','Update V2 comparison and V3 signals','--',*FILES)
     git('push','origin','HEAD:refs/heads/main')
     print('V2 + V3 GitHub 更新完成',stamp)
+    from v3_line import after_upload
+    after_upload()
 if __name__=='__main__':main()
 
