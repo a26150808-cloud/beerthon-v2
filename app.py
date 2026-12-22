@@ -36,7 +36,7 @@ from zoneinfo import ZoneInfo
 from ta.trend import MACD
 from ta.momentum import RSIIndicator
 
-st.set_page_config(page_title="台股選股系統", layout="wide")
+st.set_page_config(page_title="Beerthon V3｜選股追蹤", layout="wide")
 
 # =========================
 # 登入設定
@@ -1921,7 +1921,7 @@ def perform_manual_refresh(scan_limit):
 # UI
 # =========================
 
-st.title("📈 台股選股系統（進階版）")
+st.title("📈 Beerthon ｜選股追蹤")
 st.warning("本工具只提供候選股與操作參考，不保證獲利，也不是自動下單。")
 
 with st.sidebar:
@@ -2057,6 +2057,15 @@ with st.sidebar:
             unsafe_allow_html=True
         )
 
+
+_page = st.radio("主畫面", ["V3 短線低價股", "V2 原版對照"], horizontal=True, key="beerthon_page")
+if _page.startswith("V3"):
+    from v3_board import show_board
+    _v3_result, _v3_error, _ = load_analysis_result_checked()
+    if _v3_error:
+        st.warning(_v3_error)
+    show_board(_v3_result or {})
+    st.stop()
 
 st.subheader("🔥 今日 Top 10 推薦")
 
