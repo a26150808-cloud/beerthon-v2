@@ -2510,7 +2510,18 @@ with st.sidebar:
 
 _page = st.radio("主畫面", ["V3 短線低價股", "V2 原版對照"], horizontal=True, key="beerthon_page")
 if _page.startswith("V3"):
-    from v3_board import show_board
+    # Load the deployed board source rather than reusing a prior Streamlit session's import.
+    from importlib.util import spec_from_file_location, module_from_spec
+    from pathlib import Path as _BoardPath
+    _board_spec = spec_from_file_location('beerthon_dashboard', _BoardPath(__file__).with_name('v3_board.py'))
+    _board_module = module_from_spec(_board_spec)
+    _board_spec.loader.exec_module(_board_module)
+    show_board = _board_module.show_board
+    st.caption('V3 AUTO 50/65 ｜ 自動策略 ｜ 網頁版 2026.12.22-B')
+    if st.session_state.get('admin_ok') == True:
+        st.caption('管理員手動發送請展開「下一交易日進場候選」下方的 LINE 區塊。')
+    else:
+        st.caption('LINE 手動發送限管理員。請先在側欄進入管理模式。')
     _v3_result, _v3_error, _ = load_analysis_result_checked()
     if _v3_error:
         st.warning(_v3_error)
