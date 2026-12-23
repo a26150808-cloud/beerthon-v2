@@ -86170,12 +86170,12 @@
       "建議停損": 37.71,
       "第一停利": 50.56,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 9.1,
+      "latest_price": 45.7,
+      "return_pct": 6.65,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 57
+      "tracking_days": 58
     },
     {
       "analysis_date": "2026-09-30",
@@ -88009,12 +88009,12 @@
       "建議停損": 37.27,
       "第一停利": 49.97,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 10.39,
+      "latest_price": 45.7,
+      "return_pct": 7.91,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 55
+      "tracking_days": 56
     },
     {
       "analysis_date": "2026-10-02",
@@ -89756,12 +89756,12 @@
       "建議停損": 22.04,
       "第一停利": 29.56,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -3.39,
+      "latest_price": 23.95,
+      "return_pct": -4.39,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 51
+      "tracking_days": 52
     },
     {
       "analysis_date": "2026-10-08",
@@ -90790,12 +90790,12 @@
       "建議停損": 22.57,
       "第一停利": 30.27,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -5.65,
+      "latest_price": 23.95,
+      "return_pct": -6.63,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 50
+      "tracking_days": 51
     },
     {
       "analysis_date": "2026-10-12",
@@ -91709,12 +91709,12 @@
       "建議停損": 22.75,
       "第一停利": 30.5,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -6.38,
+      "latest_price": 23.95,
+      "return_pct": -7.35,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 49
+      "tracking_days": 50
     },
     {
       "analysis_date": "2026-10-13",
@@ -92605,12 +92605,12 @@
       "建議停損": 38.46,
       "第一停利": 51.57,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 6.98,
+      "latest_price": 45.7,
+      "return_pct": 4.58,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 46
+      "tracking_days": 47
     },
     {
       "analysis_date": "2026-10-16",
@@ -92650,12 +92650,12 @@
       "建議停損": 18.52,
       "第一停利": 24.84,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 2.38,
+      "latest_price": 21.05,
+      "return_pct": -0.0,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 46
+      "tracking_days": 47
     },
     {
       "analysis_date": "2026-10-20",
@@ -93523,12 +93523,12 @@
       "建議停損": 37.27,
       "第一停利": 49.97,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 10.39,
+      "latest_price": 45.7,
+      "return_pct": 7.91,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 44
+      "tracking_days": 45
     },
     {
       "analysis_date": "2026-10-20",
@@ -94488,12 +94488,12 @@
       "建議停損": 23.23,
       "第一停利": 31.15,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -8.33,
+      "latest_price": 23.95,
+      "return_pct": -9.28,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 43
+      "tracking_days": 44
     },
     {
       "analysis_date": "2026-10-22",
@@ -96304,12 +96304,12 @@
       "建議停損": 37.8,
       "第一停利": 50.68,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 8.85,
+      "latest_price": 45.7,
+      "return_pct": 6.4,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 40
+      "tracking_days": 41
     },
     {
       "analysis_date": "2026-10-27",
@@ -98120,12 +98120,12 @@
       "建議停損": 37.62,
       "第一停利": 50.45,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 9.36,
+      "latest_price": 45.7,
+      "return_pct": 6.9,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 38
+      "tracking_days": 39
     },
     {
       "analysis_date": "2026-10-29",
@@ -98142,12 +98142,12 @@
       "建議停損": 22.57,
       "第一停利": 30.27,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -5.65,
+      "latest_price": 23.95,
+      "return_pct": -6.63,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 38
+      "tracking_days": 39
     },
     {
       "analysis_date": "2026-10-29",
@@ -98992,12 +98992,12 @@
       "建議停損": 37.97,
       "第一停利": 50.92,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 8.34,
+      "latest_price": 45.7,
+      "return_pct": 5.91,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 36
+      "tracking_days": 37
     },
     {
       "analysis_date": "2026-11-02",
@@ -99083,12 +99083,12 @@
       "建議停損": 22.75,
       "第一停利": 30.5,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -6.38,
+      "latest_price": 23.95,
+      "return_pct": -7.35,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 36
+      "tracking_days": 37
     },
     {
       "analysis_date": "2026-11-03",
@@ -99749,12 +99749,12 @@
       "建議停損": 22.79,
       "第一停利": 30.56,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -6.56,
+      "latest_price": 23.95,
+      "return_pct": -7.53,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 35
+      "tracking_days": 36
     },
     {
       "analysis_date": "2026-11-03",
@@ -99840,12 +99840,12 @@
       "建議停損": 22.79,
       "第一停利": 30.56,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -6.56,
+      "latest_price": 23.95,
+      "return_pct": -7.53,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 35
+      "tracking_days": 36
     },
     {
       "analysis_date": "2026-11-03",
@@ -99862,12 +99862,12 @@
       "建議停損": 38.46,
       "第一停利": 51.57,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 6.98,
+      "latest_price": 45.7,
+      "return_pct": 4.58,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 35
+      "tracking_days": 36
     },
     {
       "analysis_date": "2026-11-03",
@@ -99930,12 +99930,12 @@
       "建議停損": 18.22,
       "第一停利": 24.43,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 4.11,
+      "latest_price": 21.05,
+      "return_pct": 1.69,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 35
+      "tracking_days": 36
     },
     {
       "analysis_date": "2026-11-03",
@@ -100780,12 +100780,12 @@
       "建議停損": 38.5,
       "第一停利": 51.62,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 6.86,
+      "latest_price": 45.7,
+      "return_pct": 4.46,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 34
+      "tracking_days": 35
     },
     {
       "analysis_date": "2026-11-04",
@@ -100825,12 +100825,12 @@
       "建議停損": 18.04,
       "第一停利": 24.19,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 5.12,
+      "latest_price": 21.05,
+      "return_pct": 2.68,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 34
+      "tracking_days": 35
     },
     {
       "analysis_date": "2026-11-04",
@@ -100847,12 +100847,12 @@
       "建議停損": 22.4,
       "第一停利": 30.03,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -4.91,
+      "latest_price": 23.95,
+      "return_pct": -5.89,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 34
+      "tracking_days": 35
     },
     {
       "analysis_date": "2026-11-04",
@@ -101536,12 +101536,12 @@
       "建議停損": 22.88,
       "第一停利": 30.68,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -6.92,
+      "latest_price": 23.95,
+      "return_pct": -7.88,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 33
+      "tracking_days": 34
     },
     {
       "analysis_date": "2026-11-05",
@@ -101581,12 +101581,12 @@
       "建議停損": 19.05,
       "第一停利": 25.55,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -0.46,
+      "latest_price": 21.05,
+      "return_pct": -2.77,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 33
+      "tracking_days": 34
     },
     {
       "analysis_date": "2026-11-05",
@@ -101603,12 +101603,12 @@
       "建議停損": 39.69,
       "第一停利": 53.22,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 3.66,
+      "latest_price": 45.7,
+      "return_pct": 1.33,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 33
+      "tracking_days": 34
     },
     {
       "analysis_date": "2026-11-05",
@@ -101717,12 +101717,12 @@
       "建議停損": 22.88,
       "第一停利": 30.68,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -6.92,
+      "latest_price": 23.95,
+      "return_pct": -7.88,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 33
+      "tracking_days": 34
     },
     {
       "analysis_date": "2026-11-05",
@@ -101762,12 +101762,12 @@
       "建議停損": 19.05,
       "第一停利": 25.55,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -0.46,
+      "latest_price": 21.05,
+      "return_pct": -2.77,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 33
+      "tracking_days": 34
     },
     {
       "analysis_date": "2026-11-05",
@@ -101784,12 +101784,12 @@
       "建議停損": 39.69,
       "第一停利": 53.22,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 3.66,
+      "latest_price": 45.7,
+      "return_pct": 1.33,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 33
+      "tracking_days": 34
     },
     {
       "analysis_date": "2026-11-05",
@@ -102450,12 +102450,12 @@
       "建議停損": 18.66,
       "第一停利": 25.02,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 1.65,
+      "latest_price": 21.05,
+      "return_pct": -0.71,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 32
+      "tracking_days": 33
     },
     {
       "analysis_date": "2026-11-06",
@@ -102472,12 +102472,12 @@
       "建議停損": 38.37,
       "第一停利": 51.45,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 7.22,
+      "latest_price": 45.7,
+      "return_pct": 4.82,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 32
+      "tracking_days": 33
     },
     {
       "analysis_date": "2026-11-06",
@@ -102494,12 +102494,12 @@
       "建議停損": 143.88,
       "第一停利": 192.93,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 5.5,
+      "latest_price": 169.5,
+      "return_pct": 3.67,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 32
+      "tracking_days": 33
     },
     {
       "analysis_date": "2026-11-06",
@@ -102516,12 +102516,12 @@
       "建議停損": 22.62,
       "第一停利": 30.33,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -5.84,
+      "latest_price": 23.95,
+      "return_pct": -6.81,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 32
+      "tracking_days": 33
     },
     {
       "analysis_date": "2026-11-06",
@@ -102607,12 +102607,12 @@
       "建議停損": 18.66,
       "第一停利": 25.02,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 1.65,
+      "latest_price": 21.05,
+      "return_pct": -0.71,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 32
+      "tracking_days": 33
     },
     {
       "analysis_date": "2026-11-06",
@@ -102629,12 +102629,12 @@
       "建議停損": 38.37,
       "第一停利": 51.45,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 7.22,
+      "latest_price": 45.7,
+      "return_pct": 4.82,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 32
+      "tracking_days": 33
     },
     {
       "analysis_date": "2026-11-06",
@@ -102651,12 +102651,12 @@
       "建議停損": 22.62,
       "第一停利": 30.33,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -5.84,
+      "latest_price": 23.95,
+      "return_pct": -6.81,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 32
+      "tracking_days": 33
     },
     {
       "analysis_date": "2026-11-06",
@@ -103317,12 +103317,12 @@
       "建議停損": 139.92,
       "第一停利": 187.62,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 8.49,
+      "latest_price": 169.5,
+      "return_pct": 6.6,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 31
+      "tracking_days": 32
     },
     {
       "analysis_date": "2026-11-09",
@@ -103408,12 +103408,12 @@
       "建議停損": 19.14,
       "第一停利": 25.66,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -0.92,
+      "latest_price": 21.05,
+      "return_pct": -3.22,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 31
+      "tracking_days": 32
     },
     {
       "analysis_date": "2026-11-09",
@@ -103430,12 +103430,12 @@
       "建議停損": 38.63,
       "第一停利": 51.8,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 6.49,
+      "latest_price": 45.7,
+      "return_pct": 4.1,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 31
+      "tracking_days": 32
     },
     {
       "analysis_date": "2026-11-09",
@@ -103475,12 +103475,12 @@
       "建議停損": 19.14,
       "第一停利": 25.66,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -0.92,
+      "latest_price": 21.05,
+      "return_pct": -3.22,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 31
+      "tracking_days": 32
     },
     {
       "analysis_date": "2026-11-09",
@@ -103497,12 +103497,12 @@
       "建議停損": 38.63,
       "第一停利": 51.8,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 6.49,
+      "latest_price": 45.7,
+      "return_pct": 4.1,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 31
+      "tracking_days": 32
     },
     {
       "analysis_date": "2026-11-09",
@@ -103542,12 +103542,12 @@
       "建議停損": 22.62,
       "第一停利": 30.33,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -5.84,
+      "latest_price": 23.95,
+      "return_pct": -6.81,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 31
+      "tracking_days": 32
     },
     {
       "analysis_date": "2026-11-09",
@@ -104415,12 +104415,12 @@
       "建議停損": 40.61,
       "第一停利": 54.46,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 1.3,
+      "latest_price": 45.7,
+      "return_pct": -0.98,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 30
+      "tracking_days": 31
     },
     {
       "analysis_date": "2026-11-10",
@@ -104437,12 +104437,12 @@
       "建議停損": 22.88,
       "第一停利": 30.68,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -6.92,
+      "latest_price": 23.95,
+      "return_pct": -7.88,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 30
+      "tracking_days": 31
     },
     {
       "analysis_date": "2026-11-10",
@@ -104459,12 +104459,12 @@
       "建議停損": 20.06,
       "第一停利": 26.9,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -5.48,
+      "latest_price": 21.05,
+      "return_pct": -7.68,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 30
+      "tracking_days": 31
     },
     {
       "analysis_date": "2026-11-10",
@@ -105217,12 +105217,12 @@
       "建議停損": 42.02,
       "第一停利": 56.34,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -2.09,
+      "latest_price": 45.7,
+      "return_pct": -4.29,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 27
+      "tracking_days": 28
     },
     {
       "analysis_date": "2026-11-13",
@@ -105331,12 +105331,12 @@
       "建議停損": 42.02,
       "第一停利": 56.34,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -2.09,
+      "latest_price": 45.7,
+      "return_pct": -4.29,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 27
+      "tracking_days": 28
     },
     {
       "analysis_date": "2026-11-13",
@@ -106020,12 +106020,12 @@
       "建議停損": 23.58,
       "第一停利": 31.62,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -9.7,
+      "latest_price": 23.95,
+      "return_pct": -10.63,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 26
+      "tracking_days": 27
     },
     {
       "analysis_date": "2026-11-16",
@@ -106042,12 +106042,12 @@
       "建議停損": 19.98,
       "第一停利": 26.79,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -5.07,
+      "latest_price": 21.05,
+      "return_pct": -7.27,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 26
+      "tracking_days": 27
     },
     {
       "analysis_date": "2026-11-16",
@@ -106133,12 +106133,12 @@
       "建議停損": 41.71,
       "第一停利": 55.93,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -1.37,
+      "latest_price": 45.7,
+      "return_pct": -3.59,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 26
+      "tracking_days": 27
     },
     {
       "analysis_date": "2026-11-16",
@@ -106247,12 +106247,12 @@
       "建議停損": 23.58,
       "第一停利": 31.62,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -9.7,
+      "latest_price": 23.95,
+      "return_pct": -10.63,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 26
+      "tracking_days": 27
     },
     {
       "analysis_date": "2026-11-16",
@@ -106269,12 +106269,12 @@
       "建議停損": 19.98,
       "第一停利": 26.79,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -5.07,
+      "latest_price": 21.05,
+      "return_pct": -7.27,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 26
+      "tracking_days": 27
     },
     {
       "analysis_date": "2026-11-16",
@@ -106291,12 +106291,12 @@
       "建議停損": 41.71,
       "第一停利": 55.93,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -1.37,
+      "latest_price": 45.7,
+      "return_pct": -3.59,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 26
+      "tracking_days": 27
     },
     {
       "analysis_date": "2026-11-16",
@@ -106934,12 +106934,12 @@
       "建議停損": 41.18,
       "第一停利": 55.22,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -0.11,
+      "latest_price": 45.7,
+      "return_pct": -2.35,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 24
+      "tracking_days": 25
     },
     {
       "analysis_date": "2026-11-18",
@@ -106979,12 +106979,12 @@
       "建議停損": 20.15,
       "第一停利": 27.02,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -5.9,
+      "latest_price": 21.05,
+      "return_pct": -8.08,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 24
+      "tracking_days": 25
     },
     {
       "analysis_date": "2026-11-18",
@@ -107070,12 +107070,12 @@
       "建議停損": 144.76,
       "第一停利": 194.11,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 4.86,
+      "latest_price": 169.5,
+      "return_pct": 3.04,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 24
+      "tracking_days": 25
     },
     {
       "analysis_date": "2026-11-18",
@@ -107092,12 +107092,12 @@
       "建議停損": 22.66,
       "第一停利": 30.38,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -6.02,
+      "latest_price": 23.95,
+      "return_pct": -6.99,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 24
+      "tracking_days": 25
     },
     {
       "analysis_date": "2026-11-18",
@@ -107137,12 +107137,12 @@
       "建議停損": 41.18,
       "第一停利": 55.22,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -0.11,
+      "latest_price": 45.7,
+      "return_pct": -2.35,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 24
+      "tracking_days": 25
     },
     {
       "analysis_date": "2026-11-18",
@@ -107159,12 +107159,12 @@
       "建議停損": 20.15,
       "第一停利": 27.02,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -5.9,
+      "latest_price": 21.05,
+      "return_pct": -8.08,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 24
+      "tracking_days": 25
     },
     {
       "analysis_date": "2026-11-18",
@@ -107204,12 +107204,12 @@
       "建議停損": 22.66,
       "第一停利": 30.38,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -6.02,
+      "latest_price": 23.95,
+      "return_pct": -6.99,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 24
+      "tracking_days": 25
     },
     {
       "analysis_date": "2026-11-18",
@@ -107226,12 +107226,12 @@
       "建議停損": 46.55,
       "第一停利": 62.42,
       "status": "holding",
-      "latest_price": 50.1,
-      "return_pct": -5.29,
+      "latest_price": 49.95,
+      "return_pct": -5.58,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 24
+      "tracking_days": 25
     },
     {
       "analysis_date": "2026-11-18",
@@ -107800,12 +107800,12 @@
       "建議停損": 19.8,
       "第一停利": 26.55,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -4.22,
+      "latest_price": 21.05,
+      "return_pct": -6.44,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 23
+      "tracking_days": 24
     },
     {
       "analysis_date": "2026-11-19",
@@ -107845,12 +107845,12 @@
       "建議停損": 40.83,
       "第一停利": 54.75,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 0.75,
+      "latest_price": 45.7,
+      "return_pct": -1.51,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 23
+      "tracking_days": 24
     },
     {
       "analysis_date": "2026-11-19",
@@ -107913,12 +107913,12 @@
       "建議停損": 146.08,
       "第一停利": 195.88,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 3.92,
+      "latest_price": 169.5,
+      "return_pct": 2.11,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 23
+      "tracking_days": 24
     },
     {
       "analysis_date": "2026-11-19",
@@ -107958,12 +107958,12 @@
       "建議停損": 696.96,
       "第一停利": 934.56,
       "status": "holding",
-      "latest_price": 828.0,
-      "return_pct": 4.55,
+      "latest_price": 812.0,
+      "return_pct": 2.53,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 23
+      "tracking_days": 24
     },
     {
       "analysis_date": "2026-11-19",
@@ -107980,12 +107980,12 @@
       "建議停損": 46.99,
       "第一停利": 63.01,
       "status": "holding",
-      "latest_price": 50.1,
-      "return_pct": -6.18,
+      "latest_price": 49.95,
+      "return_pct": -6.46,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 23
+      "tracking_days": 24
     },
     {
       "analysis_date": "2026-11-19",
@@ -108025,12 +108025,12 @@
       "建議停損": 19.8,
       "第一停利": 26.55,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -4.22,
+      "latest_price": 21.05,
+      "return_pct": -6.44,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 23
+      "tracking_days": 24
     },
     {
       "analysis_date": "2026-11-19",
@@ -108047,12 +108047,12 @@
       "建議停損": 40.83,
       "第一停利": 54.75,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 0.75,
+      "latest_price": 45.7,
+      "return_pct": -1.51,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 23
+      "tracking_days": 24
     },
     {
       "analysis_date": "2026-11-19",
@@ -108138,12 +108138,12 @@
       "建議停損": 46.99,
       "第一停利": 63.01,
       "status": "holding",
-      "latest_price": 50.1,
-      "return_pct": -6.18,
+      "latest_price": 49.95,
+      "return_pct": -6.46,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 23
+      "tracking_days": 24
     },
     {
       "analysis_date": "2026-11-19",
@@ -108183,12 +108183,12 @@
       "建議停損": 22.13,
       "第一停利": 29.68,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -3.78,
+      "latest_price": 23.95,
+      "return_pct": -4.77,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 23
+      "tracking_days": 24
     },
     {
       "analysis_date": "2026-11-19",
@@ -108757,12 +108757,12 @@
       "建議停損": 159.28,
       "第一停利": 213.58,
       "status": "holding",
-      "latest_price": 206.0,
-      "return_pct": 13.81,
+      "latest_price": 200.5,
+      "return_pct": 10.77,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 20
+      "tracking_days": 21
     },
     {
       "analysis_date": "2026-11-24",
@@ -108779,12 +108779,12 @@
       "建議停損": 168.96,
       "第一停利": 226.56,
       "status": "holding",
-      "latest_price": 194.5,
-      "return_pct": 1.3,
+      "latest_price": 193.5,
+      "return_pct": 0.78,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 20
+      "tracking_days": 21
     },
     {
       "analysis_date": "2026-11-24",
@@ -108801,12 +108801,12 @@
       "建議停損": 19.8,
       "第一停利": 26.55,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -4.22,
+      "latest_price": 21.05,
+      "return_pct": -6.44,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 20
+      "tracking_days": 21
     },
     {
       "analysis_date": "2026-11-24",
@@ -108846,12 +108846,12 @@
       "建議停損": 144.76,
       "第一停利": 194.11,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 4.86,
+      "latest_price": 169.5,
+      "return_pct": 3.04,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 20
+      "tracking_days": 21
     },
     {
       "analysis_date": "2026-11-24",
@@ -108868,12 +108868,12 @@
       "建議停損": 22.44,
       "第一停利": 30.09,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -5.1,
+      "latest_price": 23.95,
+      "return_pct": -6.08,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 20
+      "tracking_days": 21
     },
     {
       "analysis_date": "2026-11-24",
@@ -108959,12 +108959,12 @@
       "建議停損": 19.8,
       "第一停利": 26.55,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -4.22,
+      "latest_price": 21.05,
+      "return_pct": -6.44,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 20
+      "tracking_days": 21
     },
     {
       "analysis_date": "2026-11-24",
@@ -109004,12 +109004,12 @@
       "建議停損": 22.44,
       "第一停利": 30.09,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -5.1,
+      "latest_price": 23.95,
+      "return_pct": -6.08,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 20
+      "tracking_days": 21
     },
     {
       "analysis_date": "2026-11-24",
@@ -109049,12 +109049,12 @@
       "建議停損": 46.38,
       "第一停利": 62.19,
       "status": "holding",
-      "latest_price": 50.1,
-      "return_pct": -4.93,
+      "latest_price": 49.95,
+      "return_pct": -5.22,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 20
+      "tracking_days": 21
     },
     {
       "analysis_date": "2026-11-24",
@@ -109140,12 +109140,12 @@
       "建議停損": 29.26,
       "第一停利": 39.23,
       "status": "holding",
-      "latest_price": 33.0,
-      "return_pct": -0.75,
+      "latest_price": 32.4,
+      "return_pct": -2.56,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 20
+      "tracking_days": 21
     },
     {
       "analysis_date": "2026-11-25",
@@ -109207,13 +109207,14 @@
       "take_profit": 189.75,
       "建議停損": 164.17,
       "第一停利": 189.75,
-      "status": "holding",
-      "latest_price": 187.0,
-      "return_pct": 8.41,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "expired",
+      "latest_price": 187.5,
+      "return_pct": 8.7,
+      "exit_date": "2026-12-23",
+      "exit_reason": "超過20個交易日未觸發停利/停損",
       "max_tracking_days": 20,
-      "tracking_days": 19
+      "tracking_days": 20,
+      "exit_price": 187.5
     },
     {
       "analysis_date": "2026-11-25",
@@ -109321,13 +109322,14 @@
       "take_profit": 212.3,
       "建議停損": 179.49,
       "第一停利": 212.3,
-      "status": "holding",
-      "latest_price": 194.5,
-      "return_pct": 0.78,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "expired",
+      "latest_price": 193.5,
+      "return_pct": 0.26,
+      "exit_date": "2026-12-23",
+      "exit_reason": "超過20個交易日未觸發停利/停損",
       "max_tracking_days": 20,
-      "tracking_days": 19
+      "tracking_days": 20,
+      "exit_price": 193.5
     },
     {
       "analysis_date": "2026-11-25",
@@ -109550,13 +109552,14 @@
       "take_profit": 61.38,
       "建議停損": 51.89,
       "第一停利": 61.38,
-      "status": "holding",
-      "latest_price": 60.8,
-      "return_pct": 8.96,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "expired",
+      "latest_price": 60.2,
+      "return_pct": 7.89,
+      "exit_date": "2026-12-23",
+      "exit_reason": "超過20個交易日未觸發停利/停損",
       "max_tracking_days": 20,
-      "tracking_days": 19
+      "tracking_days": 20,
+      "exit_price": 60.2
     },
     {
       "analysis_date": "2026-11-25",
@@ -109665,12 +109668,12 @@
       "建議停損": 169.84,
       "第一停利": 227.74,
       "status": "holding",
-      "latest_price": 194.5,
-      "return_pct": 0.78,
+      "latest_price": 193.5,
+      "return_pct": 0.26,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 19
+      "tracking_days": 20
     },
     {
       "analysis_date": "2026-11-25",
@@ -109710,12 +109713,12 @@
       "建議停損": 40.22,
       "第一停利": 53.93,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 2.3,
+      "latest_price": 45.7,
+      "return_pct": 0.0,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 19
+      "tracking_days": 20
     },
     {
       "analysis_date": "2026-11-25",
@@ -109732,12 +109735,12 @@
       "建議停損": 143.88,
       "第一停利": 192.93,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 5.5,
+      "latest_price": 169.5,
+      "return_pct": 3.67,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 19
+      "tracking_days": 20
     },
     {
       "analysis_date": "2026-11-25",
@@ -109777,12 +109780,12 @@
       "建議停損": 19.36,
       "第一停利": 25.96,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -2.05,
+      "latest_price": 21.05,
+      "return_pct": -4.32,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 19
+      "tracking_days": 20
     },
     {
       "analysis_date": "2026-11-25",
@@ -109914,12 +109917,12 @@
       "建議停損": 40.22,
       "第一停利": 53.93,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 2.3,
+      "latest_price": 45.7,
+      "return_pct": 0.0,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 19
+      "tracking_days": 20
     },
     {
       "analysis_date": "2026-11-25",
@@ -109936,12 +109939,12 @@
       "建議停損": 19.36,
       "第一停利": 25.96,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -2.05,
+      "latest_price": 21.05,
+      "return_pct": -4.32,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 19
+      "tracking_days": 20
     },
     {
       "analysis_date": "2026-11-25",
@@ -110004,12 +110007,12 @@
       "建議停損": 22.0,
       "第一停利": 29.5,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -3.2,
+      "latest_price": 23.95,
+      "return_pct": -4.2,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 19
+      "tracking_days": 20
     },
     {
       "analysis_date": "2026-11-25",
@@ -110049,12 +110052,12 @@
       "建議停損": 44.35,
       "第一停利": 59.47,
       "status": "holding",
-      "latest_price": 50.1,
-      "return_pct": -0.6,
+      "latest_price": 49.95,
+      "return_pct": -0.89,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 19
+      "tracking_days": 20
     },
     {
       "analysis_date": "2026-11-30",
@@ -110117,12 +110120,12 @@
       "建議停損": 189.72,
       "第一停利": 224.4,
       "status": "holding",
-      "latest_price": 215.5,
-      "return_pct": 5.64,
+      "latest_price": 210.0,
+      "return_pct": 2.94,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 16
+      "tracking_days": 17
     },
     {
       "analysis_date": "2026-11-30",
@@ -110231,12 +110234,12 @@
       "建議停損": 166.06,
       "第一停利": 191.4,
       "status": "holding",
-      "latest_price": 187.0,
-      "return_pct": 7.47,
+      "latest_price": 187.5,
+      "return_pct": 7.76,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 16
+      "tracking_days": 17
     },
     {
       "analysis_date": "2026-11-30",
@@ -110644,12 +110647,12 @@
       "建議停損": 20.11,
       "第一停利": 26.96,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -5.69,
+      "latest_price": 21.05,
+      "return_pct": -7.88,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 16
+      "tracking_days": 17
     },
     {
       "analysis_date": "2026-11-30",
@@ -110735,12 +110738,12 @@
       "建議停損": 145.2,
       "第一停利": 194.7,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 4.55,
+      "latest_price": 169.5,
+      "return_pct": 2.73,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 16
+      "tracking_days": 17
     },
     {
       "analysis_date": "2026-11-30",
@@ -110826,12 +110829,12 @@
       "建議停損": 20.11,
       "第一停利": 26.96,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -5.69,
+      "latest_price": 21.05,
+      "return_pct": -7.88,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 16
+      "tracking_days": 17
     },
     {
       "analysis_date": "2026-11-30",
@@ -110848,12 +110851,12 @@
       "建議停損": 46.73,
       "第一停利": 62.66,
       "status": "holding",
-      "latest_price": 50.1,
-      "return_pct": -5.65,
+      "latest_price": 49.95,
+      "return_pct": -5.93,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 16
+      "tracking_days": 17
     },
     {
       "analysis_date": "2026-11-30",
@@ -110916,12 +110919,12 @@
       "建議停損": 22.09,
       "第一停利": 29.62,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -3.59,
+      "latest_price": 23.95,
+      "return_pct": -4.58,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 16
+      "tracking_days": 17
     },
     {
       "analysis_date": "2026-11-30",
@@ -111168,12 +111171,12 @@
       "建議停損": 166.55,
       "第一停利": 191.95,
       "status": "holding",
-      "latest_price": 187.0,
-      "return_pct": 7.16,
+      "latest_price": 187.5,
+      "return_pct": 7.45,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 15
+      "tracking_days": 16
     },
     {
       "analysis_date": "2026-12-01",
@@ -111443,12 +111446,12 @@
       "建議停損": 176.0,
       "第一停利": 236.0,
       "status": "holding",
-      "latest_price": 194.5,
-      "return_pct": -2.75,
+      "latest_price": 193.5,
+      "return_pct": -3.25,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 15
+      "tracking_days": 16
     },
     {
       "analysis_date": "2026-12-01",
@@ -111511,12 +111514,12 @@
       "建議停損": 42.15,
       "第一停利": 56.52,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -2.4,
+      "latest_price": 45.7,
+      "return_pct": -4.59,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 15
+      "tracking_days": 16
     },
     {
       "analysis_date": "2026-12-01",
@@ -111694,12 +111697,12 @@
       "建議停損": 42.15,
       "第一停利": 56.52,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -2.4,
+      "latest_price": 45.7,
+      "return_pct": -4.59,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 15
+      "tracking_days": 16
     },
     {
       "analysis_date": "2026-12-01",
@@ -111739,12 +111742,12 @@
       "建議停損": 19.45,
       "第一停利": 26.08,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -2.49,
+      "latest_price": 21.05,
+      "return_pct": -4.75,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 15
+      "tracking_days": 16
     },
     {
       "analysis_date": "2026-12-01",
@@ -112060,12 +112063,12 @@
       "建議停損": 167.02,
       "第一停利": 192.5,
       "status": "holding",
-      "latest_price": 187.0,
-      "return_pct": 6.86,
+      "latest_price": 187.5,
+      "return_pct": 7.14,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 14
+      "tracking_days": 15
     },
     {
       "analysis_date": "2026-12-02",
@@ -112357,13 +112360,14 @@
       "take_profit": 484.98,
       "建議停損": 361.68,
       "第一停利": 484.98,
-      "status": "holding",
-      "latest_price": 373.0,
-      "return_pct": -9.25,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 346.5,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 14
+      "tracking_days": 15,
+      "exit_price": 361.68
     },
     {
       "analysis_date": "2026-12-02",
@@ -112518,12 +112522,12 @@
       "建議停損": 176.0,
       "第一停利": 236.0,
       "status": "holding",
-      "latest_price": 194.5,
-      "return_pct": -2.75,
+      "latest_price": 193.5,
+      "return_pct": -3.25,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 14
+      "tracking_days": 15
     },
     {
       "analysis_date": "2026-12-02",
@@ -112540,12 +112544,12 @@
       "建議停損": 41.23,
       "第一停利": 55.28,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -0.21,
+      "latest_price": 45.7,
+      "return_pct": -2.45,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 14
+      "tracking_days": 15
     },
     {
       "analysis_date": "2026-12-02",
@@ -112654,12 +112658,12 @@
       "建議停損": 41.23,
       "第一停利": 55.28,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -0.21,
+      "latest_price": 45.7,
+      "return_pct": -2.45,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 14
+      "tracking_days": 15
     },
     {
       "analysis_date": "2026-12-02",
@@ -112699,12 +112703,12 @@
       "建議停損": 19.23,
       "第一停利": 25.78,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -1.37,
+      "latest_price": 21.05,
+      "return_pct": -3.66,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 14
+      "tracking_days": 15
     },
     {
       "analysis_date": "2026-12-02",
@@ -112721,12 +112725,12 @@
       "建議停損": 40.7,
       "第一停利": 54.57,
       "status": "holding",
-      "latest_price": 47.25,
-      "return_pct": 2.16,
+      "latest_price": 46.9,
+      "return_pct": 1.41,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 14
+      "tracking_days": 15
     },
     {
       "analysis_date": "2026-12-02",
@@ -113019,12 +113023,12 @@
       "建議停損": 168.02,
       "第一停利": 193.05,
       "status": "holding",
-      "latest_price": 187.0,
-      "return_pct": 6.55,
+      "latest_price": 187.5,
+      "return_pct": 6.84,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 12
+      "tracking_days": 13
     },
     {
       "analysis_date": "2026-12-04",
@@ -113110,12 +113114,12 @@
       "建議停損": 19.67,
       "第一停利": 23.26,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 1.89,
+      "latest_price": 21.05,
+      "return_pct": -0.47,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 12
+      "tracking_days": 13
     },
     {
       "analysis_date": "2026-12-04",
@@ -113430,13 +113434,14 @@
       "take_profit": 467.87,
       "建議停損": 348.92,
       "第一停利": 467.87,
-      "status": "holding",
-      "latest_price": 373.0,
-      "return_pct": -5.93,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 346.5,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 12
+      "tracking_days": 13,
+      "exit_price": 348.92
     },
     {
       "analysis_date": "2026-12-04",
@@ -113637,12 +113642,12 @@
       "建議停損": 39.47,
       "第一停利": 52.92,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 4.24,
+      "latest_price": 45.7,
+      "return_pct": 1.9,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 12
+      "tracking_days": 13
     },
     {
       "analysis_date": "2026-12-04",
@@ -113682,12 +113687,12 @@
       "建議停損": 40.79,
       "第一停利": 54.69,
       "status": "holding",
-      "latest_price": 47.25,
-      "return_pct": 1.94,
+      "latest_price": 46.9,
+      "return_pct": 1.19,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 12
+      "tracking_days": 13
     },
     {
       "analysis_date": "2026-12-04",
@@ -113819,12 +113824,12 @@
       "建議停損": 168.58,
       "第一停利": 194.15,
       "status": "holding",
-      "latest_price": 187.0,
-      "return_pct": 5.95,
+      "latest_price": 187.5,
+      "return_pct": 6.23,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 11
+      "tracking_days": 12
     },
     {
       "analysis_date": "2026-12-07",
@@ -113841,12 +113846,12 @@
       "建議停損": 160.13,
       "第一停利": 182.6,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 3.92,
+      "latest_price": 169.5,
+      "return_pct": 2.11,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 11
+      "tracking_days": 12
     },
     {
       "analysis_date": "2026-12-07",
@@ -114047,12 +114052,12 @@
       "建議停損": 19.67,
       "第一停利": 23.26,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 1.89,
+      "latest_price": 21.05,
+      "return_pct": -0.47,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 11
+      "tracking_days": 12
     },
     {
       "analysis_date": "2026-12-07",
@@ -114184,12 +114189,12 @@
       "建議停損": 165.0,
       "第一停利": 221.25,
       "status": "holding",
-      "latest_price": 206.0,
-      "return_pct": 9.87,
+      "latest_price": 200.5,
+      "return_pct": 6.93,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 11
+      "tracking_days": 12
     },
     {
       "analysis_date": "2026-12-07",
@@ -114205,13 +114210,14 @@
       "take_profit": 477.31,
       "建議停損": 355.96,
       "第一停利": 477.31,
-      "status": "holding",
-      "latest_price": 373.0,
-      "return_pct": -7.79,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 346.5,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 11
+      "tracking_days": 12,
+      "exit_price": 355.96
     },
     {
       "analysis_date": "2026-12-07",
@@ -114504,12 +114510,12 @@
       "建議停損": 39.38,
       "第一停利": 52.8,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 4.47,
+      "latest_price": 45.7,
+      "return_pct": 2.12,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 11
+      "tracking_days": 12
     },
     {
       "analysis_date": "2026-12-07",
@@ -114526,12 +114532,12 @@
       "建議停損": 29.74,
       "第一停利": 39.88,
       "status": "holding",
-      "latest_price": 34.4,
-      "return_pct": 1.78,
+      "latest_price": 32.75,
+      "return_pct": -3.11,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 11
+      "tracking_days": 12
     },
     {
       "analysis_date": "2026-12-07",
@@ -114709,12 +114715,12 @@
       "建議停損": 169.25,
       "第一停利": 199.1,
       "status": "holding",
-      "latest_price": 187.0,
-      "return_pct": 3.31,
+      "latest_price": 187.5,
+      "return_pct": 3.59,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 10
+      "tracking_days": 11
     },
     {
       "analysis_date": "2026-12-08",
@@ -114731,12 +114737,12 @@
       "建議停損": 160.38,
       "第一停利": 180.95,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 4.86,
+      "latest_price": 169.5,
+      "return_pct": 3.04,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 10
+      "tracking_days": 11
     },
     {
       "analysis_date": "2026-12-08",
@@ -115006,12 +115012,12 @@
       "建議停損": 19.67,
       "第一停利": 23.26,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 1.89,
+      "latest_price": 21.05,
+      "return_pct": -0.47,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 10
+      "tracking_days": 11
     },
     {
       "analysis_date": "2026-12-08",
@@ -115096,13 +115102,14 @@
       "take_profit": 466.1,
       "建議停損": 347.6,
       "第一停利": 466.1,
-      "status": "holding",
-      "latest_price": 373.0,
-      "return_pct": -5.57,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 346.5,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 10
+      "tracking_days": 11,
+      "exit_price": 347.6
     },
     {
       "analysis_date": "2026-12-08",
@@ -115211,12 +115218,12 @@
       "建議停損": 165.88,
       "第一停利": 222.43,
       "status": "holding",
-      "latest_price": 206.0,
-      "return_pct": 9.28,
+      "latest_price": 200.5,
+      "return_pct": 6.37,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 10
+      "tracking_days": 11
     },
     {
       "analysis_date": "2026-12-08",
@@ -115417,12 +115424,12 @@
       "建議停損": 20.42,
       "第一停利": 27.38,
       "status": "holding",
-      "latest_price": 22.85,
-      "return_pct": -1.51,
+      "latest_price": 22.7,
+      "return_pct": -2.16,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 10
+      "tracking_days": 11
     },
     {
       "analysis_date": "2026-12-08",
@@ -115508,12 +115515,12 @@
       "建議停損": 38.94,
       "第一停利": 52.21,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 5.65,
+      "latest_price": 45.7,
+      "return_pct": 3.28,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 10
+      "tracking_days": 11
     },
     {
       "analysis_date": "2026-12-08",
@@ -115576,12 +115583,12 @@
       "建議停損": 161.19,
       "第一停利": 185.35,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 2.37,
+      "latest_price": 169.5,
+      "return_pct": 0.59,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 7
+      "tracking_days": 8
     },
     {
       "analysis_date": "2026-12-11",
@@ -115598,12 +115605,12 @@
       "建議停損": 171.3,
       "第一停利": 201.3,
       "status": "holding",
-      "latest_price": 187.0,
-      "return_pct": 2.19,
+      "latest_price": 187.5,
+      "return_pct": 2.46,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 7
+      "tracking_days": 8
     },
     {
       "analysis_date": "2026-12-11",
@@ -115919,12 +115926,12 @@
       "建議停損": 47.15,
       "第一停利": 55.77,
       "status": "holding",
-      "latest_price": 53.0,
-      "return_pct": 4.54,
+      "latest_price": 53.1,
+      "return_pct": 4.73,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 7
+      "tracking_days": 8
     },
     {
       "analysis_date": "2026-12-11",
@@ -115964,12 +115971,12 @@
       "建議停損": 19.2,
       "第一停利": 22.71,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 4.36,
+      "latest_price": 21.05,
+      "return_pct": 1.94,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 7
+      "tracking_days": 8
     },
     {
       "analysis_date": "2026-12-11",
@@ -115986,12 +115993,12 @@
       "建議停損": 14.74,
       "第一停利": 17.44,
       "status": "holding",
-      "latest_price": 15.7,
-      "return_pct": -0.95,
+      "latest_price": 15.55,
+      "return_pct": -1.89,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 7
+      "tracking_days": 8
     },
     {
       "analysis_date": "2026-12-11",
@@ -116100,12 +116107,12 @@
       "建議停損": 148.28,
       "第一停利": 198.83,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 2.37,
+      "latest_price": 169.5,
+      "return_pct": 0.59,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 7
+      "tracking_days": 8
     },
     {
       "analysis_date": "2026-12-11",
@@ -116122,12 +116129,12 @@
       "建議停損": 326.48,
       "第一停利": 437.78,
       "status": "holding",
-      "latest_price": 373.0,
-      "return_pct": 0.54,
+      "latest_price": 346.5,
+      "return_pct": -6.6,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 7
+      "tracking_days": 8
     },
     {
       "analysis_date": "2026-12-11",
@@ -116305,12 +116312,12 @@
       "建議停損": 28.6,
       "第一停利": 38.35,
       "status": "holding",
-      "latest_price": 34.4,
-      "return_pct": 5.85,
+      "latest_price": 32.75,
+      "return_pct": 0.77,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 7
+      "tracking_days": 8
     },
     {
       "analysis_date": "2026-12-11",
@@ -116396,12 +116403,12 @@
       "建議停損": 20.46,
       "第一停利": 27.43,
       "status": "holding",
-      "latest_price": 24.85,
-      "return_pct": 6.88,
+      "latest_price": 24.2,
+      "return_pct": 4.09,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 7
+      "tracking_days": 8
     },
     {
       "analysis_date": "2026-12-11",
@@ -116418,12 +116425,12 @@
       "建議停損": 21.43,
       "第一停利": 28.73,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": -0.62,
+      "latest_price": 23.95,
+      "return_pct": -1.64,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 7
+      "tracking_days": 8
     },
     {
       "analysis_date": "2026-12-11",
@@ -116555,12 +116562,12 @@
       "建議停損": 161.45,
       "第一停利": 185.9,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 2.07,
+      "latest_price": 169.5,
+      "return_pct": 0.3,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -116577,12 +116584,12 @@
       "建議停損": 172.01,
       "第一停利": 201.85,
       "status": "holding",
-      "latest_price": 187.0,
-      "return_pct": 1.91,
+      "latest_price": 187.5,
+      "return_pct": 2.18,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -116806,12 +116813,12 @@
       "建議停損": 41.71,
       "第一停利": 49.33,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 4.24,
+      "latest_price": 45.7,
+      "return_pct": 1.9,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -116897,12 +116904,12 @@
       "建議停損": 14.65,
       "第一停利": 17.33,
       "status": "holding",
-      "latest_price": 15.7,
-      "return_pct": -0.32,
+      "latest_price": 15.55,
+      "return_pct": -1.27,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -116941,13 +116948,14 @@
       "take_profit": 36.88,
       "建議停損": 27.5,
       "第一停利": 36.88,
-      "status": "holding",
-      "latest_price": 29.95,
-      "return_pct": -4.16,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 27.45,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7,
+      "exit_price": 27.5
     },
     {
       "analysis_date": "2026-12-14",
@@ -116987,12 +116995,12 @@
       "建議停損": 47.08,
       "第一停利": 63.13,
       "status": "holding",
-      "latest_price": 58.8,
-      "return_pct": 9.91,
+      "latest_price": 59.0,
+      "return_pct": 10.28,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -117032,12 +117040,12 @@
       "建議停損": 171.6,
       "第一停利": 230.1,
       "status": "holding",
-      "latest_price": 194.5,
-      "return_pct": -0.26,
+      "latest_price": 193.5,
+      "return_pct": -0.77,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -117100,12 +117108,12 @@
       "建議停損": 148.72,
       "第一停利": 199.42,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 2.07,
+      "latest_price": 169.5,
+      "return_pct": 0.3,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -117122,12 +117130,12 @@
       "建議停損": 337.04,
       "第一停利": 451.94,
       "status": "holding",
-      "latest_price": 373.0,
-      "return_pct": -2.61,
+      "latest_price": 346.5,
+      "return_pct": -9.53,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -117144,12 +117152,12 @@
       "建議停損": 47.08,
       "第一停利": 63.13,
       "status": "holding",
-      "latest_price": 58.8,
-      "return_pct": 9.91,
+      "latest_price": 59.0,
+      "return_pct": 10.28,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -117188,13 +117196,14 @@
       "take_profit": 36.88,
       "建議停損": 27.5,
       "第一停利": 36.88,
-      "status": "holding",
-      "latest_price": 29.95,
-      "return_pct": -4.16,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 27.45,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7,
+      "exit_price": 27.5
     },
     {
       "analysis_date": "2026-12-14",
@@ -117211,12 +117220,12 @@
       "建議停損": 39.47,
       "第一停利": 52.92,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 4.24,
+      "latest_price": 45.7,
+      "return_pct": 1.9,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -117233,12 +117242,12 @@
       "建議停損": 48.31,
       "第一停利": 64.78,
       "status": "holding",
-      "latest_price": 53.6,
-      "return_pct": -2.37,
+      "latest_price": 52.5,
+      "return_pct": -4.37,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -117255,12 +117264,12 @@
       "建議停損": 34.67,
       "第一停利": 46.49,
       "status": "holding",
-      "latest_price": 38.1,
-      "return_pct": -3.3,
+      "latest_price": 37.6,
+      "return_pct": -4.57,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -117277,12 +117286,12 @@
       "建議停損": 19.54,
       "第一停利": 26.2,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -2.93,
+      "latest_price": 21.05,
+      "return_pct": -5.18,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -117299,12 +117308,12 @@
       "建議停損": 45.76,
       "第一停利": 61.36,
       "status": "holding",
-      "latest_price": 56.6,
-      "return_pct": 8.85,
+      "latest_price": 56.9,
+      "return_pct": 9.42,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -117321,12 +117330,12 @@
       "建議停損": 40.66,
       "第一停利": 54.52,
       "status": "holding",
-      "latest_price": 43.0,
-      "return_pct": -6.93,
+      "latest_price": 46.8,
+      "return_pct": 1.3,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 6
+      "tracking_days": 7
     },
     {
       "analysis_date": "2026-12-14",
@@ -117389,12 +117398,12 @@
       "建議停損": 161.85,
       "第一停利": 189.75,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 0.0,
+      "latest_price": 169.5,
+      "return_pct": -1.74,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-15",
@@ -117479,13 +117488,14 @@
       "take_profit": 71.06,
       "建議停損": 60.08,
       "第一停利": 71.06,
-      "status": "holding",
-      "latest_price": 61.0,
-      "return_pct": -5.57,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 58.1,
+      "return_pct": -7.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 20,
-      "tracking_days": 5
+      "tracking_days": 6,
+      "exit_price": 60.08
     },
     {
       "analysis_date": "2026-12-15",
@@ -117686,12 +117696,12 @@
       "建議停損": 22.18,
       "第一停利": 26.24,
       "status": "holding",
-      "latest_price": 23.05,
-      "return_pct": -3.35,
+      "latest_price": 23.0,
+      "return_pct": -3.56,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-15",
@@ -117800,12 +117810,12 @@
       "建議停損": 14.37,
       "第一停利": 16.99,
       "status": "holding",
-      "latest_price": 15.7,
-      "return_pct": 1.62,
+      "latest_price": 15.55,
+      "return_pct": 0.65,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-15",
@@ -117844,13 +117854,14 @@
       "take_profit": 476.72,
       "建議停損": 355.52,
       "第一停利": 476.72,
-      "status": "holding",
-      "latest_price": 373.0,
-      "return_pct": -7.67,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 346.5,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6,
+      "exit_price": 355.52
     },
     {
       "analysis_date": "2026-12-15",
@@ -117889,13 +117900,14 @@
       "take_profit": 36.58,
       "建議停損": 27.28,
       "第一停利": 36.58,
-      "status": "holding",
-      "latest_price": 29.95,
-      "return_pct": -3.39,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 27.45,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6,
+      "exit_price": 27.28
     },
     {
       "analysis_date": "2026-12-15",
@@ -117935,12 +117947,12 @@
       "建議停損": 151.8,
       "第一停利": 203.55,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 0.0,
+      "latest_price": 169.5,
+      "return_pct": -1.74,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-15",
@@ -117957,12 +117969,12 @@
       "建議停損": 169.84,
       "第一停利": 227.74,
       "status": "holding",
-      "latest_price": 194.5,
-      "return_pct": 0.78,
+      "latest_price": 193.5,
+      "return_pct": 0.26,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-15",
@@ -117979,12 +117991,12 @@
       "建議停損": 164.12,
       "第一停利": 220.07,
       "status": "holding",
-      "latest_price": 206.0,
-      "return_pct": 10.46,
+      "latest_price": 200.5,
+      "return_pct": 7.51,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-15",
@@ -118046,13 +118058,14 @@
       "take_profit": 36.58,
       "建議停損": 27.28,
       "第一停利": 36.58,
-      "status": "holding",
-      "latest_price": 29.95,
-      "return_pct": -3.39,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 27.45,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6,
+      "exit_price": 27.28
     },
     {
       "analysis_date": "2026-12-15",
@@ -118115,12 +118128,12 @@
       "建議停損": 42.9,
       "第一停利": 57.52,
       "status": "holding",
-      "latest_price": 54.5,
-      "return_pct": 11.79,
+      "latest_price": 52.8,
+      "return_pct": 8.31,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-15",
@@ -118137,12 +118150,12 @@
       "建議停損": 41.67,
       "第一停利": 55.87,
       "status": "holding",
-      "latest_price": 47.9,
-      "return_pct": 1.16,
+      "latest_price": 47.25,
+      "return_pct": -0.21,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-15",
@@ -118159,12 +118172,12 @@
       "建議停損": 45.5,
       "第一停利": 61.01,
       "status": "holding",
-      "latest_price": 58.8,
-      "return_pct": 13.73,
+      "latest_price": 59.0,
+      "return_pct": 14.12,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-15",
@@ -118181,12 +118194,12 @@
       "建議停損": 46.02,
       "第一停利": 61.71,
       "status": "holding",
-      "latest_price": 56.6,
-      "return_pct": 8.22,
+      "latest_price": 56.9,
+      "return_pct": 8.8,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-15",
@@ -118226,12 +118239,12 @@
       "建議停損": 34.19,
       "第一停利": 45.84,
       "status": "holding",
-      "latest_price": 38.1,
-      "return_pct": -1.93,
+      "latest_price": 37.6,
+      "return_pct": -3.22,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-15",
@@ -118248,12 +118261,12 @@
       "建議停損": 50.51,
       "第一停利": 67.73,
       "status": "holding",
-      "latest_price": 59.6,
-      "return_pct": 3.83,
+      "latest_price": 58.5,
+      "return_pct": 1.92,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 5
+      "tracking_days": 6
     },
     {
       "analysis_date": "2026-12-16",
@@ -118316,12 +118329,12 @@
       "建議停損": 162.29,
       "第一停利": 190.85,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": -0.58,
+      "latest_price": 169.5,
+      "return_pct": -2.31,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -118476,12 +118489,12 @@
       "建議停損": 76.82,
       "第一停利": 90.86,
       "status": "holding",
-      "latest_price": 85.9,
-      "return_pct": 4.0,
+      "latest_price": 82.1,
+      "return_pct": -0.61,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -118497,13 +118510,14 @@
       "take_profit": 38.12,
       "建議停損": 32.22,
       "第一停利": 38.12,
-      "status": "holding",
-      "latest_price": 32.5,
-      "return_pct": -6.2,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 31.95,
+      "return_pct": -7.01,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 20,
-      "tracking_days": 4
+      "tracking_days": 5,
+      "exit_price": 32.22
     },
     {
       "analysis_date": "2026-12-16",
@@ -118566,12 +118580,12 @@
       "建議停損": 22.09,
       "第一停利": 26.13,
       "status": "holding",
-      "latest_price": 23.05,
-      "return_pct": -2.95,
+      "latest_price": 23.0,
+      "return_pct": -3.16,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -118657,12 +118671,12 @@
       "建議停損": 41.34,
       "第一停利": 48.4,
       "status": "holding",
-      "latest_price": 42.45,
-      "return_pct": -3.52,
+      "latest_price": 44.0,
+      "return_pct": 0.0,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -118679,12 +118693,12 @@
       "建議停損": 14.51,
       "第一停利": 17.16,
       "status": "holding",
-      "latest_price": 15.7,
-      "return_pct": 0.64,
+      "latest_price": 15.55,
+      "return_pct": -0.32,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -118815,13 +118829,14 @@
       "take_profit": 459.61,
       "建議停損": 342.76,
       "第一停利": 459.61,
-      "status": "holding",
-      "latest_price": 373.0,
-      "return_pct": -4.24,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 346.5,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5,
+      "exit_price": 342.76
     },
     {
       "analysis_date": "2026-12-16",
@@ -118907,12 +118922,12 @@
       "建議停損": 45.32,
       "第一停利": 60.77,
       "status": "holding",
-      "latest_price": 54.5,
-      "return_pct": 5.83,
+      "latest_price": 52.8,
+      "return_pct": 2.52,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -118929,12 +118944,12 @@
       "建議停損": 29.44,
       "第一停利": 39.47,
       "status": "holding",
-      "latest_price": 34.4,
-      "return_pct": 2.84,
+      "latest_price": 32.75,
+      "return_pct": -2.09,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -118974,12 +118989,12 @@
       "建議停損": 45.32,
       "第一停利": 60.77,
       "status": "holding",
-      "latest_price": 54.5,
-      "return_pct": 5.83,
+      "latest_price": 52.8,
+      "return_pct": 2.52,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -118996,12 +119011,12 @@
       "建議停損": 29.44,
       "第一停利": 39.47,
       "status": "holding",
-      "latest_price": 34.4,
-      "return_pct": 2.84,
+      "latest_price": 32.75,
+      "return_pct": -2.09,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -119018,12 +119033,12 @@
       "建議停損": 38.72,
       "第一停利": 51.92,
       "status": "holding",
-      "latest_price": 42.45,
-      "return_pct": -3.52,
+      "latest_price": 44.0,
+      "return_pct": 0.0,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -119040,12 +119055,12 @@
       "建議停損": 46.64,
       "第一停利": 62.54,
       "status": "holding",
-      "latest_price": 58.8,
-      "return_pct": 10.94,
+      "latest_price": 59.0,
+      "return_pct": 11.32,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -119062,12 +119077,12 @@
       "建議停損": 39.03,
       "第一停利": 52.33,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 5.41,
+      "latest_price": 45.7,
+      "return_pct": 3.04,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -119084,12 +119099,12 @@
       "建議停損": 45.67,
       "第一停利": 61.24,
       "status": "holding",
-      "latest_price": 56.6,
-      "return_pct": 9.06,
+      "latest_price": 56.9,
+      "return_pct": 9.63,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -119106,12 +119121,12 @@
       "建議停損": 40.74,
       "第一停利": 54.63,
       "status": "holding",
-      "latest_price": 43.0,
-      "return_pct": -7.13,
+      "latest_price": 46.8,
+      "return_pct": 1.08,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -119128,12 +119143,12 @@
       "建議停損": 20.94,
       "第一停利": 28.08,
       "status": "holding",
-      "latest_price": 24.2,
-      "return_pct": 1.68,
+      "latest_price": 23.95,
+      "return_pct": 0.63,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-16",
@@ -119150,12 +119165,12 @@
       "建議停損": 33.26,
       "第一停利": 44.6,
       "status": "holding",
-      "latest_price": 38.1,
-      "return_pct": 0.79,
+      "latest_price": 37.6,
+      "return_pct": -0.53,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 4
+      "tracking_days": 5
     },
     {
       "analysis_date": "2026-12-18",
@@ -119195,12 +119210,12 @@
       "建議停損": 954.81,
       "第一停利": 1111.0,
       "status": "holding",
-      "latest_price": 1035.0,
-      "return_pct": 2.48,
+      "latest_price": 1005.0,
+      "return_pct": -0.5,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119217,12 +119232,12 @@
       "建議停損": 182.28,
       "第一停利": 215.6,
       "status": "holding",
-      "latest_price": 206.0,
-      "return_pct": 5.1,
+      "latest_price": 200.5,
+      "return_pct": 2.3,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119239,12 +119254,12 @@
       "建議停損": 760.14,
       "第一停利": 844.8,
       "status": "holding",
-      "latest_price": 790.0,
-      "return_pct": 2.86,
+      "latest_price": 781.0,
+      "return_pct": 1.69,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119260,13 +119275,14 @@
       "take_profit": 298.65,
       "建議停損": 253.75,
       "第一停利": 298.65,
-      "status": "holding",
-      "latest_price": 268.0,
-      "return_pct": -1.29,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 244.5,
+      "return_pct": -6.54,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3,
+      "exit_price": 253.75
     },
     {
       "analysis_date": "2026-12-18",
@@ -119283,12 +119299,12 @@
       "建議停損": 79.98,
       "第一停利": 94.6,
       "status": "holding",
-      "latest_price": 85.9,
-      "return_pct": -0.12,
+      "latest_price": 82.1,
+      "return_pct": -4.53,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119305,12 +119321,12 @@
       "建議停損": 163.02,
       "第一停利": 189.75,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 0.0,
+      "latest_price": 169.5,
+      "return_pct": -1.74,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119327,12 +119343,12 @@
       "建議停損": 1515.9,
       "第一停利": 1793.0,
       "status": "holding",
-      "latest_price": 1790.0,
-      "return_pct": 9.82,
+      "latest_price": 1615.0,
+      "return_pct": -0.92,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119349,12 +119365,12 @@
       "建議停損": 212.39,
       "第一停利": 244.75,
       "status": "holding",
-      "latest_price": 225.5,
-      "return_pct": 1.35,
+      "latest_price": 219.5,
+      "return_pct": -1.35,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119393,13 +119409,14 @@
       "take_profit": 37.95,
       "建議停損": 32.09,
       "第一停利": 37.95,
-      "status": "holding",
-      "latest_price": 32.5,
-      "return_pct": -5.8,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 31.95,
+      "return_pct": -6.99,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3,
+      "exit_price": 32.09
     },
     {
       "analysis_date": "2026-12-18",
@@ -119439,12 +119456,12 @@
       "建議停損": 55.64,
       "第一停利": 64.57,
       "status": "holding",
-      "latest_price": 60.8,
-      "return_pct": 3.58,
+      "latest_price": 60.2,
+      "return_pct": 2.56,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119461,12 +119478,12 @@
       "建議停損": 22.04,
       "第一停利": 26.07,
       "status": "holding",
-      "latest_price": 23.05,
-      "return_pct": -2.74,
+      "latest_price": 23.0,
+      "return_pct": -2.95,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119483,12 +119500,12 @@
       "建議停損": 26.09,
       "第一停利": 30.85,
       "status": "holding",
-      "latest_price": 28.4,
-      "return_pct": 1.25,
+      "latest_price": 28.05,
+      "return_pct": -0.0,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119550,13 +119567,14 @@
       "take_profit": 23.43,
       "建議停損": 21.13,
       "第一停利": 23.43,
-      "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 1.17,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 21.05,
+      "return_pct": -0.8,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3,
+      "exit_price": 21.13
     },
     {
       "analysis_date": "2026-12-18",
@@ -119573,12 +119591,12 @@
       "建議停損": 35.34,
       "第一停利": 41.8,
       "status": "holding",
-      "latest_price": 38.05,
-      "return_pct": 0.13,
+      "latest_price": 37.0,
+      "return_pct": -2.63,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119595,12 +119613,12 @@
       "建議停損": 47.24,
       "第一停利": 55.88,
       "status": "holding",
-      "latest_price": 50.4,
-      "return_pct": -0.79,
+      "latest_price": 49.0,
+      "return_pct": -3.54,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119617,12 +119635,12 @@
       "建議停損": 1434.4,
       "第一停利": 1923.4,
       "status": "holding",
-      "latest_price": 1790.0,
-      "return_pct": 9.82,
+      "latest_price": 1615.0,
+      "return_pct": -0.92,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119638,13 +119656,14 @@
       "take_profit": 477.9,
       "建議停損": 356.4,
       "第一停利": 477.9,
-      "status": "holding",
-      "latest_price": 373.0,
-      "return_pct": -7.9,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 346.5,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3,
+      "exit_price": 356.4
     },
     {
       "analysis_date": "2026-12-18",
@@ -119661,12 +119680,12 @@
       "建議停損": 144.76,
       "第一停利": 194.11,
       "status": "holding",
-      "latest_price": 177.5,
-      "return_pct": 7.9,
+      "latest_price": 178.0,
+      "return_pct": 8.21,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119706,12 +119725,12 @@
       "建議停損": 57.46,
       "第一停利": 77.05,
       "status": "holding",
-      "latest_price": 72.3,
-      "return_pct": 10.72,
+      "latest_price": 73.0,
+      "return_pct": 11.79,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119728,12 +119747,12 @@
       "建議停損": 229.24,
       "第一停利": 307.39,
       "status": "holding",
-      "latest_price": 287.5,
-      "return_pct": 10.36,
+      "latest_price": 291.5,
+      "return_pct": 11.9,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119750,12 +119769,12 @@
       "建議停損": 1557.6,
       "第一停利": 2088.6,
       "status": "holding",
-      "latest_price": 1815.0,
-      "return_pct": 2.54,
+      "latest_price": 1775.0,
+      "return_pct": 0.28,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119771,13 +119790,14 @@
       "take_profit": 14679.2,
       "建議停損": 10947.2,
       "第一停利": 14679.2,
-      "status": "holding",
-      "latest_price": 11800.0,
-      "return_pct": -5.14,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 10620.0,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3,
+      "exit_price": 10947.2
     },
     {
       "analysis_date": "2026-12-18",
@@ -119794,12 +119814,12 @@
       "建議停損": 50.07,
       "第一停利": 67.14,
       "status": "holding",
-      "latest_price": 58.8,
-      "return_pct": 3.34,
+      "latest_price": 59.0,
+      "return_pct": 3.69,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119816,12 +119836,12 @@
       "建議停損": 542.96,
       "第一停利": 728.06,
       "status": "holding",
-      "latest_price": 603.0,
-      "return_pct": -2.27,
+      "latest_price": 590.0,
+      "return_pct": -4.38,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119861,12 +119881,12 @@
       "建議停損": 50.07,
       "第一停利": 67.14,
       "status": "holding",
-      "latest_price": 58.8,
-      "return_pct": 3.34,
+      "latest_price": 59.0,
+      "return_pct": 3.69,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119883,12 +119903,12 @@
       "建議停損": 37.36,
       "第一停利": 50.09,
       "status": "holding",
-      "latest_price": 46.45,
-      "return_pct": 9.42,
+      "latest_price": 43.4,
+      "return_pct": 2.24,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119905,12 +119925,12 @@
       "建議停損": 41.49,
       "第一停利": 55.64,
       "status": "holding",
-      "latest_price": 47.25,
-      "return_pct": 0.21,
+      "latest_price": 46.9,
+      "return_pct": -0.53,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119927,12 +119947,12 @@
       "建議停損": 39.64,
       "第一停利": 53.16,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 3.77,
+      "latest_price": 45.7,
+      "return_pct": 1.44,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119949,12 +119969,12 @@
       "建議停損": 19.01,
       "第一停利": 25.49,
       "status": "holding",
-      "latest_price": 22.45,
-      "return_pct": 3.94,
+      "latest_price": 22.4,
+      "return_pct": 3.7,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119971,12 +119991,12 @@
       "建議停損": 37.09,
       "第一停利": 49.74,
       "status": "holding",
-      "latest_price": 42.45,
-      "return_pct": 0.71,
+      "latest_price": 44.0,
+      "return_pct": 4.39,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -119993,12 +120013,12 @@
       "建議停損": 33.84,
       "第一停利": 45.37,
       "status": "holding",
-      "latest_price": 38.1,
-      "return_pct": -0.91,
+      "latest_price": 37.6,
+      "return_pct": -2.21,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -120015,12 +120035,12 @@
       "建議停損": 46.38,
       "第一停利": 62.19,
       "status": "holding",
-      "latest_price": 56.6,
-      "return_pct": 7.4,
+      "latest_price": 56.9,
+      "return_pct": 7.97,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-18",
@@ -120037,12 +120057,12 @@
       "建議停損": 36.26,
       "第一停利": 48.62,
       "status": "holding",
-      "latest_price": 42.05,
-      "return_pct": 2.06,
+      "latest_price": 41.95,
+      "return_pct": 1.82,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 2
+      "tracking_days": 3
     },
     {
       "analysis_date": "2026-12-21",
@@ -120059,12 +120079,12 @@
       "建議停損": 161.36,
       "第一停利": 190.85,
       "status": "holding",
-      "latest_price": 177.5,
-      "return_pct": 2.31,
+      "latest_price": 178.0,
+      "return_pct": 2.59,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120081,12 +120101,12 @@
       "建議停損": 194.84,
       "第一停利": 230.45,
       "status": "holding",
-      "latest_price": 206.0,
-      "return_pct": -1.67,
+      "latest_price": 200.5,
+      "return_pct": -4.3,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120126,12 +120146,12 @@
       "建議停損": 958.54,
       "第一停利": 1122.0,
       "status": "holding",
-      "latest_price": 1035.0,
-      "return_pct": 1.47,
+      "latest_price": 1005.0,
+      "return_pct": -1.47,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120148,12 +120168,12 @@
       "建議停損": 111.6,
       "第一停利": 132.0,
       "status": "holding",
-      "latest_price": 123.5,
-      "return_pct": 2.92,
+      "latest_price": 118.5,
+      "return_pct": -1.25,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120215,13 +120235,14 @@
       "take_profit": 1042.8,
       "建議停損": 911.01,
       "第一停利": 1042.8,
-      "status": "holding",
-      "latest_price": 932.0,
-      "return_pct": -1.69,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 899.0,
+      "return_pct": -3.9,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2,
+      "exit_price": 911.01
     },
     {
       "analysis_date": "2026-12-21",
@@ -120238,12 +120259,12 @@
       "建議停損": 213.47,
       "第一停利": 250.8,
       "status": "holding",
-      "latest_price": 225.5,
-      "return_pct": -1.1,
+      "latest_price": 219.5,
+      "return_pct": -3.73,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120260,12 +120281,12 @@
       "建議停損": 163.41,
       "第一停利": 189.75,
       "status": "holding",
-      "latest_price": 172.5,
-      "return_pct": 0.0,
+      "latest_price": 169.5,
+      "return_pct": -1.74,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120281,13 +120302,14 @@
       "take_profit": 24.09,
       "建議停損": 21.17,
       "第一停利": 24.09,
-      "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -1.6,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 21.05,
+      "return_pct": -3.33,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2,
+      "exit_price": 21.17
     },
     {
       "analysis_date": "2026-12-21",
@@ -120304,12 +120326,12 @@
       "建議停損": 31.67,
       "第一停利": 37.45,
       "status": "holding",
-      "latest_price": 32.5,
-      "return_pct": -4.55,
+      "latest_price": 31.95,
+      "return_pct": -6.17,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120326,12 +120348,12 @@
       "建議停損": 41.48,
       "第一停利": 49.06,
       "status": "holding",
-      "latest_price": 46.45,
-      "return_pct": 4.15,
+      "latest_price": 43.4,
+      "return_pct": -2.69,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120348,12 +120370,12 @@
       "建議停損": 44.68,
       "第一停利": 52.42,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -1.89,
+      "latest_price": 45.7,
+      "return_pct": -4.09,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120393,12 +120415,12 @@
       "建議停損": 50.87,
       "第一停利": 60.17,
       "status": "holding",
-      "latest_price": 56.6,
-      "return_pct": 3.47,
+      "latest_price": 56.9,
+      "return_pct": 4.02,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120415,12 +120437,12 @@
       "建議停損": 21.9,
       "第一停利": 25.9,
       "status": "holding",
-      "latest_price": 23.05,
-      "return_pct": -2.12,
+      "latest_price": 23.0,
+      "return_pct": -2.34,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120437,12 +120459,12 @@
       "建議停損": 50.96,
       "第一停利": 60.28,
       "status": "holding",
-      "latest_price": 55.5,
-      "return_pct": 1.28,
+      "latest_price": 53.9,
+      "return_pct": -1.64,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120482,12 +120504,12 @@
       "建議停損": 23.57,
       "第一停利": 27.28,
       "status": "holding",
-      "latest_price": 24.85,
-      "return_pct": 0.2,
+      "latest_price": 24.2,
+      "return_pct": -2.42,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120504,12 +120526,12 @@
       "建議停損": 152.68,
       "第一停利": 204.73,
       "status": "holding",
-      "latest_price": 177.5,
-      "return_pct": 2.31,
+      "latest_price": 178.0,
+      "return_pct": 2.59,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120526,12 +120548,12 @@
       "建議停損": 27.1,
       "第一停利": 36.34,
       "status": "holding",
-      "latest_price": 29.95,
-      "return_pct": -2.76,
+      "latest_price": 27.45,
+      "return_pct": -10.88,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120547,13 +120569,14 @@
       "take_profit": 6159.6,
       "建議停損": 4593.6,
       "第一停利": 6159.6,
-      "status": "holding",
-      "latest_price": 4945.0,
-      "return_pct": -5.27,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 4480.0,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2,
+      "exit_price": 4593.6
     },
     {
       "analysis_date": "2026-12-21",
@@ -120570,12 +120593,12 @@
       "建議停損": 61.34,
       "第一停利": 82.25,
       "status": "holding",
-      "latest_price": 72.3,
-      "return_pct": 3.73,
+      "latest_price": 73.0,
+      "return_pct": 4.73,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120592,12 +120615,12 @@
       "建議停損": 21.82,
       "第一停利": 29.26,
       "status": "holding",
-      "latest_price": 24.85,
-      "return_pct": 0.2,
+      "latest_price": 24.2,
+      "return_pct": -2.42,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120614,12 +120637,12 @@
       "建議停損": 976.8,
       "第一停利": 1309.8,
       "status": "holding",
-      "latest_price": 1060.0,
-      "return_pct": -4.5,
+      "latest_price": 990.0,
+      "return_pct": -10.81,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120636,12 +120659,12 @@
       "建議停損": 52.54,
       "第一停利": 70.45,
       "status": "holding",
-      "latest_price": 58.8,
-      "return_pct": -1.51,
+      "latest_price": 59.0,
+      "return_pct": -1.17,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120657,13 +120680,14 @@
       "take_profit": 488.52,
       "建議停損": 364.32,
       "第一停利": 488.52,
-      "status": "holding",
-      "latest_price": 373.0,
-      "return_pct": -9.9,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 346.5,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2,
+      "exit_price": 364.32
     },
     {
       "analysis_date": "2026-12-21",
@@ -120680,12 +120704,12 @@
       "建議停損": 1434.4,
       "第一停利": 1923.4,
       "status": "holding",
-      "latest_price": 1790.0,
-      "return_pct": 9.82,
+      "latest_price": 1615.0,
+      "return_pct": -0.92,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120701,13 +120725,14 @@
       "take_profit": 338.66,
       "建議停損": 252.56,
       "第一停利": 338.66,
-      "status": "holding",
-      "latest_price": 276.0,
-      "return_pct": -3.83,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 248.5,
+      "return_pct": -12.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2,
+      "exit_price": 252.56
     },
     {
       "analysis_date": "2026-12-21",
@@ -120724,12 +120749,12 @@
       "建議停損": 27.1,
       "第一停利": 36.34,
       "status": "holding",
-      "latest_price": 29.95,
-      "return_pct": -2.76,
+      "latest_price": 27.45,
+      "return_pct": -10.88,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120746,12 +120771,12 @@
       "建議停損": 52.54,
       "第一停利": 70.45,
       "status": "holding",
-      "latest_price": 58.8,
-      "return_pct": -1.51,
+      "latest_price": 59.0,
+      "return_pct": -1.17,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120768,12 +120793,12 @@
       "建議停損": 21.82,
       "第一停利": 29.26,
       "status": "holding",
-      "latest_price": 24.85,
-      "return_pct": 0.2,
+      "latest_price": 24.2,
+      "return_pct": -2.42,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120790,12 +120815,12 @@
       "建議停損": 41.93,
       "第一停利": 56.23,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": -1.89,
+      "latest_price": 45.7,
+      "return_pct": -4.09,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120812,12 +120837,12 @@
       "建議停損": 39.25,
       "第一停利": 52.63,
       "status": "holding",
-      "latest_price": 46.45,
-      "return_pct": 4.15,
+      "latest_price": 43.4,
+      "return_pct": -2.69,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120834,12 +120859,12 @@
       "建議停損": 38.28,
       "第一停利": 51.33,
       "status": "holding",
-      "latest_price": 44.9,
-      "return_pct": 3.22,
+      "latest_price": 44.5,
+      "return_pct": 2.3,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120856,12 +120881,12 @@
       "建議停損": 17.12,
       "第一停利": 22.95,
       "status": "holding",
-      "latest_price": 20.1,
-      "return_pct": 3.34,
+      "latest_price": 19.65,
+      "return_pct": 1.03,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120878,12 +120903,12 @@
       "建議停損": 19.27,
       "第一停利": 25.84,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": -1.6,
+      "latest_price": 21.05,
+      "return_pct": -3.88,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120900,12 +120925,12 @@
       "建議停損": 41.4,
       "第一停利": 55.52,
       "status": "holding",
-      "latest_price": 47.25,
-      "return_pct": 0.43,
+      "latest_price": 46.9,
+      "return_pct": -0.32,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-21",
@@ -120922,12 +120947,12 @@
       "建議停損": 30.36,
       "第一停利": 40.71,
       "status": "holding",
-      "latest_price": 31.8,
-      "return_pct": -7.83,
+      "latest_price": 34.95,
+      "return_pct": 1.3,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 1
+      "tracking_days": 2
     },
     {
       "analysis_date": "2026-12-22",
@@ -120944,12 +120969,12 @@
       "建議停損": 165.08,
       "第一停利": 195.25,
       "status": "holding",
-      "latest_price": 177.5,
-      "return_pct": 0.0,
+      "latest_price": 178.0,
+      "return_pct": 0.28,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -120966,12 +120991,12 @@
       "建議停損": 191.58,
       "第一停利": 226.6,
       "status": "holding",
-      "latest_price": 206.0,
-      "return_pct": 0.0,
+      "latest_price": 200.5,
+      "return_pct": -2.67,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -120987,13 +121012,14 @@
       "take_profit": 687.5,
       "建議停損": 606.13,
       "第一停利": 687.5,
-      "status": "holding",
-      "latest_price": 625.0,
-      "return_pct": 0.0,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 623.0,
+      "return_pct": -3.02,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1,
+      "exit_price": 606.13
     },
     {
       "analysis_date": "2026-12-22",
@@ -121010,12 +121036,12 @@
       "建議停損": 72.17,
       "第一停利": 85.36,
       "status": "holding",
-      "latest_price": 77.6,
-      "return_pct": 0.0,
+      "latest_price": 76.1,
+      "return_pct": -1.93,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121032,12 +121058,12 @@
       "建議停損": 777.34,
       "第一停利": 908.6,
       "status": "holding",
-      "latest_price": 826.0,
-      "return_pct": 0.0,
+      "latest_price": 833.0,
+      "return_pct": 0.85,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121054,12 +121080,12 @@
       "建議停損": 376.19,
       "第一停利": 444.95,
       "status": "holding",
-      "latest_price": 404.5,
-      "return_pct": 0.0,
+      "latest_price": 390.5,
+      "return_pct": -3.46,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121076,12 +121102,12 @@
       "建議停損": 114.86,
       "第一停利": 135.85,
       "status": "holding",
-      "latest_price": 123.5,
-      "return_pct": 0.0,
+      "latest_price": 118.5,
+      "return_pct": -4.05,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121097,13 +121123,14 @@
       "take_profit": 1025.2,
       "建議停損": 910.81,
       "第一停利": 1025.2,
-      "status": "holding",
-      "latest_price": 932.0,
-      "return_pct": 0.0,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 899.0,
+      "return_pct": -2.27,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1,
+      "exit_price": 910.81
     },
     {
       "analysis_date": "2026-12-22",
@@ -121120,12 +121147,12 @@
       "建議停損": 79.89,
       "第一停利": 94.49,
       "status": "holding",
-      "latest_price": 85.9,
-      "return_pct": 0.0,
+      "latest_price": 82.1,
+      "return_pct": -4.42,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121142,12 +121169,12 @@
       "建議停損": 664.02,
       "第一停利": 785.4,
       "status": "holding",
-      "latest_price": 714.0,
-      "return_pct": 0.0,
+      "latest_price": 690.0,
+      "return_pct": -3.36,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121163,13 +121190,14 @@
       "take_profit": 23.7,
       "建議停損": 21.12,
       "第一停利": 23.7,
-      "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 0.0,
-      "exit_date": null,
-      "exit_reason": null,
+      "status": "loss",
+      "latest_price": 21.05,
+      "return_pct": -2.0,
+      "exit_date": "2026-12-23",
+      "exit_reason": "觸發停損",
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1,
+      "exit_price": 21.12
     },
     {
       "analysis_date": "2026-12-22",
@@ -121186,12 +121214,12 @@
       "建議停損": 30.23,
       "第一停利": 35.75,
       "status": "holding",
-      "latest_price": 32.5,
-      "return_pct": 0.0,
+      "latest_price": 31.95,
+      "return_pct": -1.69,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121208,12 +121236,12 @@
       "建議停損": 43.2,
       "第一停利": 51.1,
       "status": "holding",
-      "latest_price": 46.45,
-      "return_pct": 0.0,
+      "latest_price": 43.4,
+      "return_pct": -6.57,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121230,12 +121258,12 @@
       "建議停損": 52.64,
       "第一停利": 62.26,
       "status": "holding",
-      "latest_price": 56.6,
-      "return_pct": 0.0,
+      "latest_price": 56.9,
+      "return_pct": 0.53,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121252,12 +121280,12 @@
       "建議停損": 44.59,
       "第一停利": 51.43,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 0.0,
+      "latest_price": 45.7,
+      "return_pct": -2.25,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121274,12 +121302,12 @@
       "建議停損": 26.41,
       "第一停利": 31.24,
       "status": "holding",
-      "latest_price": 28.4,
-      "return_pct": 0.0,
+      "latest_price": 28.05,
+      "return_pct": -1.23,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121296,12 +121324,12 @@
       "建議停損": 21.44,
       "第一停利": 25.35,
       "status": "holding",
-      "latest_price": 23.05,
-      "return_pct": 0.0,
+      "latest_price": 23.0,
+      "return_pct": -0.22,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121318,12 +121346,12 @@
       "建議停損": 54.22,
       "第一停利": 64.13,
       "status": "holding",
-      "latest_price": 58.3,
-      "return_pct": 0.0,
+      "latest_price": 59.4,
+      "return_pct": 1.89,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121340,12 +121368,12 @@
       "建議停損": 47.8,
       "第一停利": 56.54,
       "status": "holding",
-      "latest_price": 51.4,
-      "return_pct": 0.0,
+      "latest_price": 51.3,
+      "return_pct": -0.19,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121362,12 +121390,12 @@
       "建議停損": 42.59,
       "第一停利": 50.38,
       "status": "holding",
-      "latest_price": 45.8,
-      "return_pct": 0.0,
+      "latest_price": 45.55,
+      "return_pct": -0.55,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 20,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121384,12 +121412,12 @@
       "建議停損": 156.2,
       "第一停利": 209.45,
       "status": "holding",
-      "latest_price": 177.5,
-      "return_pct": 0.0,
+      "latest_price": 178.0,
+      "return_pct": 0.28,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121406,12 +121434,12 @@
       "建議停損": 63.62,
       "第一停利": 85.31,
       "status": "holding",
-      "latest_price": 72.3,
-      "return_pct": 0.0,
+      "latest_price": 73.0,
+      "return_pct": 0.97,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121428,12 +121456,12 @@
       "建議停損": 1575.2,
       "第一停利": 2112.2,
       "status": "holding",
-      "latest_price": 1790.0,
-      "return_pct": 0.0,
+      "latest_price": 1615.0,
+      "return_pct": -9.78,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121450,12 +121478,12 @@
       "建議停損": 51.74,
       "第一停利": 69.38,
       "status": "holding",
-      "latest_price": 58.8,
-      "return_pct": 0.0,
+      "latest_price": 59.0,
+      "return_pct": 0.34,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121472,12 +121500,12 @@
       "建議停損": 10384.0,
       "第一停利": 13924.0,
       "status": "holding",
-      "latest_price": 11800.0,
-      "return_pct": 0.0,
+      "latest_price": 10620.0,
+      "return_pct": -10.0,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121494,12 +121522,12 @@
       "建議停損": 1460.8,
       "第一停利": 1958.8,
       "status": "holding",
-      "latest_price": 1660.0,
-      "return_pct": 0.0,
+      "latest_price": 1495.0,
+      "return_pct": -9.94,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121516,12 +121544,12 @@
       "建議停損": 719.84,
       "第一停利": 965.24,
       "status": "holding",
-      "latest_price": 818.0,
-      "return_pct": 0.0,
+      "latest_price": 813.0,
+      "return_pct": -0.61,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121538,12 +121566,12 @@
       "建議停損": 1597.2,
       "第一停利": 2141.7,
       "status": "holding",
-      "latest_price": 1815.0,
-      "return_pct": 0.0,
+      "latest_price": 1775.0,
+      "return_pct": -2.2,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121560,12 +121588,12 @@
       "建議停損": 115.72,
       "第一停利": 155.17,
       "status": "holding",
-      "latest_price": 131.5,
-      "return_pct": 0.0,
+      "latest_price": 121.5,
+      "return_pct": -7.6,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121582,12 +121610,12 @@
       "建議停損": 40.88,
       "第一停利": 54.81,
       "status": "holding",
-      "latest_price": 46.45,
-      "return_pct": 0.0,
+      "latest_price": 43.4,
+      "return_pct": -6.57,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121604,12 +121632,12 @@
       "建議停損": 51.74,
       "第一停利": 69.38,
       "status": "holding",
-      "latest_price": 58.8,
-      "return_pct": 0.0,
+      "latest_price": 59.0,
+      "return_pct": 0.34,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121626,12 +121654,12 @@
       "建議停損": 40.88,
       "第一停利": 54.81,
       "status": "holding",
-      "latest_price": 46.45,
-      "return_pct": 0.0,
+      "latest_price": 43.4,
+      "return_pct": -6.57,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121648,12 +121676,12 @@
       "建議停損": 37.36,
       "第一停利": 50.09,
       "status": "holding",
-      "latest_price": 42.45,
-      "return_pct": 0.0,
+      "latest_price": 44.0,
+      "return_pct": 3.65,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121670,12 +121698,12 @@
       "建議停損": 41.14,
       "第一停利": 55.16,
       "status": "holding",
-      "latest_price": 46.75,
-      "return_pct": 0.0,
+      "latest_price": 45.7,
+      "return_pct": -2.25,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121692,12 +121720,12 @@
       "建議停損": 17.69,
       "第一停利": 23.72,
       "status": "holding",
-      "latest_price": 20.1,
-      "return_pct": 0.0,
+      "latest_price": 19.65,
+      "return_pct": -2.24,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121714,12 +121742,12 @@
       "建議停損": 49.81,
       "第一停利": 66.79,
       "status": "holding",
-      "latest_price": 56.6,
-      "return_pct": 0.0,
+      "latest_price": 56.9,
+      "return_pct": 0.53,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121736,12 +121764,12 @@
       "建議停損": 38.85,
       "第一停利": 52.1,
       "status": "holding",
-      "latest_price": 44.15,
-      "return_pct": 0.0,
+      "latest_price": 44.0,
+      "return_pct": -0.34,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121758,12 +121786,12 @@
       "建議停損": 48.84,
       "第一停利": 65.49,
       "status": "holding",
-      "latest_price": 55.5,
-      "return_pct": 0.0,
+      "latest_price": 53.9,
+      "return_pct": -2.88,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121780,12 +121808,12 @@
       "建議停損": 18.96,
       "第一停利": 25.43,
       "status": "holding",
-      "latest_price": 21.55,
-      "return_pct": 0.0,
+      "latest_price": 21.05,
+      "return_pct": -2.32,
       "exit_date": null,
       "exit_reason": null,
       "max_tracking_days": 60,
-      "tracking_days": 0
+      "tracking_days": 1
     },
     {
       "analysis_date": "2026-12-22",
@@ -121802,7 +121830,887 @@
       "建議停損": 52.45,
       "第一停利": 70.33,
       "status": "holding",
-      "latest_price": 59.6,
+      "latest_price": 58.5,
+      "return_pct": -1.85,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 1
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "原本TOP10",
+      "股票代號": "2645",
+      "股票名稱": "長榮航太",
+      "等級": "S級",
+      "總分": 188.0,
+      "entry_price": 178.0,
+      "stop_loss": 165.54,
+      "take_profit": 195.8,
+      "建議停損": 165.54,
+      "第一停利": 195.8,
+      "status": "holding",
+      "latest_price": 178.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "原本TOP10",
+      "股票代號": "5289",
+      "股票名稱": "宜鼎",
+      "等級": "S級",
+      "總分": 170.0,
+      "entry_price": 833.0,
+      "stop_loss": 780.52,
+      "take_profit": 916.3,
+      "建議停損": 780.52,
+      "第一停利": 916.3,
+      "status": "holding",
+      "latest_price": 833.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "原本TOP10",
+      "股票代號": "6446",
+      "股票名稱": "藥華藥",
+      "等級": "S級",
+      "總分": 160.0,
+      "entry_price": 1445.0,
+      "stop_loss": 1343.85,
+      "take_profit": 1589.5,
+      "建議停損": 1343.85,
+      "第一停利": 1589.5,
+      "status": "holding",
+      "latest_price": 1445.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "原本TOP10",
+      "股票代號": "2404",
+      "股票名稱": "漢唐",
+      "等級": "A級",
+      "總分": 171.0,
+      "entry_price": 899.0,
+      "stop_loss": 836.07,
+      "take_profit": 988.9,
+      "建議停損": 836.07,
+      "第一停利": 988.9,
+      "status": "holding",
+      "latest_price": 899.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "原本TOP10",
+      "股票代號": "6199",
+      "股票名稱": "天品",
+      "等級": "A級",
+      "總分": 171.0,
+      "entry_price": 187.5,
+      "stop_loss": 176.55,
+      "take_profit": 206.25,
+      "建議停損": 176.55,
+      "第一停利": 206.25,
+      "status": "holding",
+      "latest_price": 187.5,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "原本TOP10",
+      "股票代號": "1597",
+      "股票名稱": "直得",
+      "等級": "A級",
+      "總分": 169.0,
+      "entry_price": 122.0,
+      "stop_loss": 113.46,
+      "take_profit": 134.2,
+      "建議停損": 113.46,
+      "第一停利": 134.2,
+      "status": "holding",
+      "latest_price": 122.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "原本TOP10",
+      "股票代號": "2317",
+      "股票名稱": "鴻海",
+      "等級": "A級",
+      "總分": 169.0,
+      "entry_price": 219.5,
+      "stop_loss": 214.06,
+      "take_profit": 241.45,
+      "建議停損": 214.06,
+      "第一停利": 241.45,
+      "status": "holding",
+      "latest_price": 219.5,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "原本TOP10",
+      "股票代號": "2357",
+      "股票名稱": "華碩",
+      "等級": "A級",
+      "總分": 169.0,
+      "entry_price": 781.0,
+      "stop_loss": 760.87,
+      "take_profit": 859.1,
+      "建議停損": 760.87,
+      "第一停利": 859.1,
+      "status": "holding",
+      "latest_price": 781.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "原本TOP10",
+      "股票代號": "2308",
+      "股票名稱": "台達電",
+      "等級": "A級",
+      "總分": 168.0,
+      "entry_price": 990.0,
+      "stop_loss": 920.7,
+      "take_profit": 1089.0,
+      "建議停損": 920.7,
+      "第一停利": 1089.0,
+      "status": "holding",
+      "latest_price": 990.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "原本TOP10",
+      "股票代號": "2412",
+      "股票名稱": "中華電",
+      "等級": "A級",
+      "總分": 168.0,
+      "entry_price": 169.5,
+      "stop_loss": 164.1,
+      "take_profit": 186.45,
+      "建議停損": 164.1,
+      "第一停利": 186.45,
+      "status": "holding",
+      "latest_price": 169.5,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "低價股TOP10",
+      "股票代號": "2890",
+      "股票名稱": "永豐金",
+      "等級": "A級",
+      "總分": 154.0,
+      "entry_price": 31.95,
+      "stop_loss": 29.71,
+      "take_profit": 35.15,
+      "建議停損": 29.71,
+      "第一停利": 35.15,
+      "status": "holding",
+      "latest_price": 31.95,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "低價股TOP10",
+      "股票代號": "2328",
+      "股票名稱": "廣宇",
+      "等級": "A級",
+      "總分": 152.0,
+      "entry_price": 43.4,
+      "stop_loss": 40.41,
+      "take_profit": 47.74,
+      "建議停損": 40.41,
+      "第一停利": 47.74,
+      "status": "holding",
+      "latest_price": 43.4,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "低價股TOP10",
+      "股票代號": "2634",
+      "股票名稱": "漢翔",
+      "等級": "A級",
+      "總分": 150.0,
+      "entry_price": 56.9,
+      "stop_loss": 52.92,
+      "take_profit": 62.59,
+      "建議停損": 52.92,
+      "第一停利": 62.59,
+      "status": "holding",
+      "latest_price": 56.9,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "低價股TOP10",
+      "股票代號": "1326",
+      "股票名稱": "台化",
+      "等級": "A級",
+      "總分": 144.0,
+      "entry_price": 59.4,
+      "stop_loss": 55.24,
+      "take_profit": 65.34,
+      "建議停損": 55.24,
+      "第一停利": 65.34,
+      "status": "holding",
+      "latest_price": 59.4,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "低價股TOP10",
+      "股票代號": "2618",
+      "股票名稱": "長榮航",
+      "等級": "A級",
+      "總分": 144.0,
+      "entry_price": 45.7,
+      "stop_loss": 44.59,
+      "take_profit": 50.27,
+      "建議停損": 44.59,
+      "第一停利": 50.27,
+      "status": "holding",
+      "latest_price": 45.7,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "低價股TOP10",
+      "股票代號": "2883",
+      "股票名稱": "凱基金",
+      "等級": "A級",
+      "總分": 143.0,
+      "entry_price": 28.05,
+      "stop_loss": 26.09,
+      "take_profit": 30.85,
+      "建議停損": 26.09,
+      "第一停利": 30.85,
+      "status": "holding",
+      "latest_price": 28.05,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "低價股TOP10",
+      "股票代號": "2801",
+      "股票名稱": "彰銀",
+      "等級": "A級",
+      "總分": 137.0,
+      "entry_price": 23.0,
+      "stop_loss": 21.39,
+      "take_profit": 25.3,
+      "建議停損": 21.39,
+      "第一停利": 25.3,
+      "status": "holding",
+      "latest_price": 23.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "低價股TOP10",
+      "股票代號": "8150",
+      "股票名稱": "南茂",
+      "等級": "A級",
+      "總分": 128.0,
+      "entry_price": 59.0,
+      "stop_loss": 54.87,
+      "take_profit": 64.9,
+      "建議停損": 54.87,
+      "第一停利": 64.9,
+      "status": "holding",
+      "latest_price": 59.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "低價股TOP10",
+      "股票代號": "2610",
+      "股票名稱": "華航",
+      "等級": "A級",
+      "總分": 123.0,
+      "entry_price": 21.05,
+      "stop_loss": 19.58,
+      "take_profit": 23.15,
+      "建議停損": 19.58,
+      "第一停利": 23.15,
+      "status": "holding",
+      "latest_price": 21.05,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "短線（強勢突破）",
+      "source": "低價股TOP10",
+      "股票代號": "2885",
+      "股票名稱": "元大金",
+      "等級": "A級",
+      "總分": 121.0,
+      "entry_price": 57.6,
+      "stop_loss": 53.57,
+      "take_profit": 63.36,
+      "建議停損": 53.57,
+      "第一停利": 63.36,
+      "status": "holding",
+      "latest_price": 57.6,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 20,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "原本TOP10",
+      "股票代號": "2645",
+      "股票名稱": "長榮航太",
+      "等級": "S級",
+      "總分": 179.0,
+      "entry_price": 178.0,
+      "stop_loss": 156.64,
+      "take_profit": 210.04,
+      "建議停損": 156.64,
+      "第一停利": 210.04,
+      "status": "holding",
+      "latest_price": 178.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "原本TOP10",
+      "股票代號": "3706",
+      "股票名稱": "神達",
+      "等級": "S級",
+      "總分": 167.0,
+      "entry_price": 73.0,
+      "stop_loss": 64.24,
+      "take_profit": 86.14,
+      "建議停損": 64.24,
+      "第一停利": 86.14,
+      "status": "holding",
+      "latest_price": 73.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "原本TOP10",
+      "股票代號": "2851",
+      "股票名稱": "中再保",
+      "等級": "S級",
+      "總分": 161.0,
+      "entry_price": 44.0,
+      "stop_loss": 38.72,
+      "take_profit": 51.92,
+      "建議停損": 38.72,
+      "第一停利": 51.92,
+      "status": "holding",
+      "latest_price": 44.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "原本TOP10",
+      "股票代號": "7750",
+      "股票名稱": "新代",
+      "等級": "A級",
+      "總分": 174.0,
+      "entry_price": 1615.0,
+      "stop_loss": 1421.2,
+      "take_profit": 1905.7,
+      "建議停損": 1421.2,
+      "第一停利": 1905.7,
+      "status": "holding",
+      "latest_price": 1615.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "原本TOP10",
+      "股票代號": "4571",
+      "股票名稱": "鈞興-KY",
+      "等級": "A級",
+      "總分": 172.0,
+      "entry_price": 197.0,
+      "stop_loss": 173.36,
+      "take_profit": 232.46,
+      "建議停損": 173.36,
+      "第一停利": 232.46,
+      "status": "holding",
+      "latest_price": 197.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "原本TOP10",
+      "股票代號": "9933",
+      "股票名稱": "中鼎",
+      "等級": "A級",
+      "總分": 171.0,
+      "entry_price": 59.0,
+      "stop_loss": 51.92,
+      "take_profit": 69.62,
+      "建議停損": 51.92,
+      "第一停利": 69.62,
+      "status": "holding",
+      "latest_price": 59.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "原本TOP10",
+      "股票代號": "2395",
+      "股票名稱": "研華",
+      "等級": "A級",
+      "總分": 159.0,
+      "entry_price": 813.0,
+      "stop_loss": 715.44,
+      "take_profit": 959.34,
+      "建議停損": 715.44,
+      "第一停利": 959.34,
+      "status": "holding",
+      "latest_price": 813.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "原本TOP10",
+      "股票代號": "3491",
+      "股票名稱": "昇達科",
+      "等級": "A級",
+      "總分": 159.0,
+      "entry_price": 1525.0,
+      "stop_loss": 1342.0,
+      "take_profit": 1799.5,
+      "建議停損": 1342.0,
+      "第一停利": 1799.5,
+      "status": "holding",
+      "latest_price": 1525.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "原本TOP10",
+      "股票代號": "3533",
+      "股票名稱": "嘉澤",
+      "等級": "A級",
+      "總分": 159.0,
+      "entry_price": 1775.0,
+      "stop_loss": 1562.0,
+      "take_profit": 2094.5,
+      "建議停損": 1562.0,
+      "第一停利": 2094.5,
+      "status": "holding",
+      "latest_price": 1775.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "原本TOP10",
+      "股票代號": "2404",
+      "股票名稱": "漢唐",
+      "等級": "A級",
+      "總分": 158.0,
+      "entry_price": 899.0,
+      "stop_loss": 791.12,
+      "take_profit": 1060.82,
+      "建議停損": 791.12,
+      "第一停利": 1060.82,
+      "status": "holding",
+      "latest_price": 899.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "低價股TOP10",
+      "股票代號": "9933",
+      "股票名稱": "中鼎",
+      "等級": "A級",
+      "總分": 171.0,
+      "entry_price": 59.0,
+      "stop_loss": 51.92,
+      "take_profit": 69.62,
+      "建議停損": 51.92,
+      "第一停利": 69.62,
+      "status": "holding",
+      "latest_price": 59.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "低價股TOP10",
+      "股票代號": "2851",
+      "股票名稱": "中再保",
+      "等級": "S級",
+      "總分": 161.0,
+      "entry_price": 44.0,
+      "stop_loss": 38.72,
+      "take_profit": 51.92,
+      "建議停損": 38.72,
+      "第一停利": 51.92,
+      "status": "holding",
+      "latest_price": 44.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "低價股TOP10",
+      "股票代號": "2328",
+      "股票名稱": "廣宇",
+      "等級": "A級",
+      "總分": 149.0,
+      "entry_price": 43.4,
+      "stop_loss": 38.19,
+      "take_profit": 51.21,
+      "建議停損": 38.19,
+      "第一停利": 51.21,
+      "status": "holding",
+      "latest_price": 43.4,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "低價股TOP10",
+      "股票代號": "6148",
+      "股票名稱": "驊宏資",
+      "等級": "A級",
+      "總分": 146.0,
+      "entry_price": 46.8,
+      "stop_loss": 41.18,
+      "take_profit": 55.22,
+      "建議停損": 41.18,
+      "第一停利": 55.22,
+      "status": "holding",
+      "latest_price": 46.8,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "低價股TOP10",
+      "股票代號": "2618",
+      "股票名稱": "長榮航",
+      "等級": "A級",
+      "總分": 139.0,
+      "entry_price": 45.7,
+      "stop_loss": 40.22,
+      "take_profit": 53.93,
+      "建議停損": 40.22,
+      "第一停利": 53.93,
+      "status": "holding",
+      "latest_price": 45.7,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "低價股TOP10",
+      "股票代號": "6140",
+      "股票名稱": "訊達",
+      "等級": "A級",
+      "總分": 138.0,
+      "entry_price": 34.95,
+      "stop_loss": 30.76,
+      "take_profit": 41.24,
+      "建議停損": 30.76,
+      "第一停利": 41.24,
+      "status": "holding",
+      "latest_price": 34.95,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "低價股TOP10",
+      "股票代號": "2634",
+      "股票名稱": "漢翔",
+      "等級": "A級",
+      "總分": 136.0,
+      "entry_price": 56.9,
+      "stop_loss": 50.07,
+      "take_profit": 67.14,
+      "建議停損": 50.07,
+      "第一停利": 67.14,
+      "status": "holding",
+      "latest_price": 56.9,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "低價股TOP10",
+      "股票代號": "6221",
+      "股票名稱": "晉泰",
+      "等級": "A級",
+      "總分": 129.0,
+      "entry_price": 44.0,
+      "stop_loss": 38.72,
+      "take_profit": 51.92,
+      "建議停損": 38.72,
+      "第一停利": 51.92,
+      "status": "holding",
+      "latest_price": 44.0,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "低價股TOP10",
+      "股票代號": "2027",
+      "股票名稱": "大成鋼",
+      "等級": "A級",
+      "總分": 124.0,
+      "entry_price": 46.9,
+      "stop_loss": 41.27,
+      "take_profit": 55.34,
+      "建議停損": 41.27,
+      "第一停利": 55.34,
+      "status": "holding",
+      "latest_price": 46.9,
+      "return_pct": 0.0,
+      "exit_date": null,
+      "exit_reason": null,
+      "max_tracking_days": 60,
+      "tracking_days": 0
+    },
+    {
+      "analysis_date": "2026-12-23",
+      "analysis_time": "2026-12-23 17:13:49",
+      "strategy_mode": "中線（趨勢穩定）",
+      "source": "低價股TOP10",
+      "股票代號": "1326",
+      "股票名稱": "台化",
+      "等級": "A級",
+      "總分": 121.0,
+      "entry_price": 59.4,
+      "stop_loss": 52.27,
+      "take_profit": 70.09,
+      "建議停損": 52.27,
+      "第一停利": 70.09,
+      "status": "holding",
+      "latest_price": 59.4,
       "return_pct": 0.0,
       "exit_date": null,
       "exit_reason": null,
@@ -121810,5 +122718,5 @@
       "tracking_days": 0
     }
   ],
-  "last_updated": "2026-12-22 15:45:01"
+  "last_updated": "2026-12-23 17:15:50"
 }
